@@ -1,3 +1,7 @@
-Developing a distributed application once it envolves lots of different activities that are not directly connected to domain problem. In this scenario, it is not difficult to see applications on which the business code is tangled to communication aspects such as connection management and parameter marshalling.
+Developing a distributed application once it envolves lots of different activities that are not directly related to the domain problem. In this scenario, it is not difficult to see applications on which the business code is tangled to communication aspects such as connection management and parameter marshalling. 
+
+In fact, developing distributed applications is very hard. There are lots of different challenges that need to be addressed, such as network latency, concurrency, scalability, security, etc. Considering all these aspects turns programming interprocess communicatition a very hard task. To complicate this reality even more, distributed systems are inherently heterogeneous, and comprise different hardware, operating systems, languages, etc.
+
+To tackle those challenges, a new layer of software, called middleware, was introduced. Middleware fits between the applications and the operating system and offer to the developers a higher level programming interface. Besides abstracting network aspects, middleware platforms usually provide a set of services to support non-functional requirements, sush as security, transaction and naming and directory services.
 
 To separate these concerns and 
