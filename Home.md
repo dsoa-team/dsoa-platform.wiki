@@ -3,4 +3,4 @@
 This project aims to develop DSOA (Dynamic Service-Oriented Architecture), a platform to support the development of dynamically adaptive service compositions. Basically this framework builds on the ideas of adaptive systems and autonomous computing to propose a platform that support _service compositions_ using an _adaptive loop_ implemented atop of dependency injection, event processing and service-oriented computing technologies.
 
 In order to introduce the platform we start our journey through the worlds of adative software and autonomic computing... Please, fasten your seatbelts!!!
-* [Adaptive Software and Autonomic Computing](./adaptiveSoftware.html)
+* [Adaptive Software and Autonomic Computing](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Software-and-Autonomic-Computing)
