@@ -1,2 +1,3 @@
 Welcome to the dsoa-platform wiki!
+
 This project aims to develop DSOA (Dynamic Service-Oriented Architecture), a framework to support the development of dynamically adaptive service compositions. Basically this framework builds on the ideas of adaptive systems and autonomous computing to propose a platform that support _service compositions_ using an _adaptive loop_ implemented atop of event processing and service technologies.
