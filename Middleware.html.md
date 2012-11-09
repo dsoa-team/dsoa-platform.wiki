@@ -11,6 +11,7 @@ Middleware platforms can be classified based on primitive abstractions that they
 * Message-oriented middleware: supports assynchronous communication between distributed componentes by message exchanging.
 * Remote Procedure Call(RPC) middleware: enables the calling of a remote procedure as if it were a local one.
 * Object-oriented middleware: combines object-oriented programming ideas with RPC enabling access to remote objects.
+
 The ideas of high-coehsion and loose cowpling lead to the proposition of components and services as application elements. These technologies have various similarities, such as configuration and deployment concerns
 
 ### References
