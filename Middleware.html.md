@@ -3,7 +3,12 @@ Developing a distributed application envolves lots of different activities that 
 
 In fact, developing distributed applications is very hard. There are lots of different challenges that need to be addressed. First of all, distributed systems are composed of distributed elements that need to interact. Programming interprocess communicatition is very hard and error prone, once it envolves lots of low level details. Distributed system components execute concurrentlly introducing the necessity of a controlling mechanism. The network presence turns it difficult (if not impossible) to obtain a vision of the _global state_ of the system, so it is hard to predict failures. These failures can also be partial, meaning that a particular element has failed, but the system can continue to operate. To complicate this scenario even more, distributed systems are inherently heterogeneous, and comprise different hardware elements, operating systems, programming languages, etc.
 
-To tackle those challenges, a new layer of software, called middleware, was introduced. Middleware fits between network operating systems and application components [1](http://www0.cs.ucl.ac.uk/staff/A.Finkelstein/fose/finalemmerich.pdf) and offer to the developers a higher level programming interface. Besides abstracting communication aspects, middleware platforms usually provide a set of services to support non-functional requirements, sush as security, transaction and naming and directory services.
+To tackle those challenges, a new layer of software, called middleware, was introduced. Middleware fits between network operating systems and application components and offer to the developers a higher level programming interface. Besides abstracting communication aspects, middleware platforms usually provide a set of services to support non-functional requirements, sush as security, transaction and naming and directory services.
+
+### Taxonomy
+Middleware platforms can be classified based on primitive abstractions that they provide to enable the communication between distributed application elements. Based on this criteria, [Emmerich](http://www0.cs.ucl.ac.uk/staff/A.Finkelstein/fose/finalemmerich.pdf) identified four distinct categories:
+* Transactional middleware: uses the two-phase commit protocol to implement distributed transactions.
+* 
 
 ### References
 [Middleware explained](http://www.comp.lancs.ac.uk/~geoff/Publications/ITPM99.pdf)
