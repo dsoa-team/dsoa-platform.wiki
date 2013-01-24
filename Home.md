@@ -4,4 +4,4 @@ This project aims to develop DSOA (Dynamic Service-Oriented Architecture), a mid
 
 In order to introduce the platform, we start our journey through the worlds of distributed systems and middleware. Afterwords, we take a look at the adative middleware and autonomic computing arenas... Please, fasten your seatbelts and lets start our trip!!!
 * [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware.html)
-* [Adaptive Middleware and Autonomic Computing](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Software-and-Autonomic-Computing)
+* [Adaptive Middleware and Autonomic Computing](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Middleware-and-Autonomic-Computing)
