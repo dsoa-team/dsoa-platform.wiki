@@ -2,9 +2,8 @@ According to the [w3c definition](http://www.w3.org/TR/ws-arch/#service), a serv
 
 In service-orientated paradigm, services are considered reusable elements that can be assembled to build higher level elements that are referred to as service compositions. Enventually, these compositions can be used as service elements to define other compositions. To enable the dynamic discovery and binding of services, the service-oriented paradigm proposes an architectural pattern reffered to as Service Oriented Architecture. This pattern is centered around of three elements: service provider, service requester (consumer), and service registry. The service provider is responsible for supplying a service implementation and for publishing a corresponding description in a service registry. The service requester discovers alternative services using some criteria, select one of them, and bind to it in order to be able to make a request. Finally, the registry acts as an intermediator enabling provider and requester to be (ideally) loosely coupled.
 
-![Service-Oriented Architecture](http://cin.ufpe.br/~fns/dsoa/images/soa.jpg)
+![Service-Oriented Architecture](http://cin.ufpe.br/~fns/dsoa/images/SOA.jpg)
 
 In the service-oriented arena, various solutions(platforms) are available, each one based on a different set of technogogies (languages, protocols, standards, etc). While defining/selecting a platform, a key point to be considered is way that compostions are defined. Basically, a service compostion establishes not only a set of service elements, but also the control and data flows that define the interactions. Idealy, service compositions should be "abstract" at design-time. It means that service references should be defined in terms of service descriptions, enabling the dynamic (runtime) discovery and binding of service elements. Besides enabling dynamic adaptation, this approach prevents the requester from the necessity of knowing, a priori, the service endpoints.
-
 
 
