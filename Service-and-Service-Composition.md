@@ -6,6 +6,10 @@ In service-orientated paradigm, services are considered reusable elements that c
 
 Figure 1 - Service-oriented Architecture
 
-In the service-oriented arena, various solutions(platforms) are available, each one based on a different set of technogogies (languages, protocols, standards, etc). While defining/selecting a platform, a key point to be considered is way that compostions are defined. Basically, a service compostion establishes not only a set of service elements, but also the control and data flows that define the interactions. Idealy, service compositions should be "abstract" at design-time. It means that service references should be defined in terms of service descriptions, enabling the dynamic (runtime) discovery and binding of service elements. Besides enabling dynamic adaptation, this approach prevents the requester from the necessity of knowing, a priori, the service endpoints.
+In the service-oriented arena, various solutions(platforms) are available, each one based on a different set of technogogies (languages, protocols, standards, etc). While defining/selecting a platform, it is very important to consider how service descriptions and compostions are specified. 
+
+* Service Description: ideally, a service description could include, besides the syntatical description of the service interface, some information concerning its non-functional aspects (quality of service attributes). It is also possible to include some semantical data and the specification of the service behaviour. 
+
+* Service Compostion: basically, a service compostion establishes not only a set of service elements, but also the control and data flows that define the interactions with these elements. Idealy, service compositions should be "abstract" at design-time. It means that its service references should be defined in terms of service descriptions, enabling the dynamic (runtime) discovery and binding of its elements. Besides enabling dynamic adaptation, this approach prevents the requester from the necessity of knowing, a priori, the service endpoints. 
 
 
