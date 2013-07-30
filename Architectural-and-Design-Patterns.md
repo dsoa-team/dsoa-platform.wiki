@@ -21,6 +21,6 @@ http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 
 * **Extension Objects Pattern(by Erich Gamma):**
 <br>
-This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.
+<p>This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.</p>
 ![The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
 Additional information: http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
