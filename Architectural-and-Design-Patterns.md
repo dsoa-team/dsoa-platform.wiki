@@ -2,3 +2,4 @@ In order to implement an adaptive middleware, it is very usefull to kwown variou
 * Proxy # http://www.oodesign.com/proxy-pattern.html
 * Interceptor # http://kircher-schwanninger.de/michael/publications/ieee_internet.pdf
 * Type Object # http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
+* Extension Objects # http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
