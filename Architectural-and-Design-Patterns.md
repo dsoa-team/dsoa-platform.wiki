@@ -1,6 +1,7 @@
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. In the sequence we present a small list of patterns that are used in Dsoa project.
 * Proxy 
 #Additional information: http://www.oodesign.com/proxy-pattern.html
+
 * **Interceptor (by ):** <br>
 #Additional information: http://kircher-schwanninger.de/michael/publications/ieee_internet.pdf
 
