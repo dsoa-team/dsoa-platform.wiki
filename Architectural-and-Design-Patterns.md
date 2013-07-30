@@ -1,9 +1,9 @@
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. In the sequence we present a small list of patterns that are used in Dsoa project.
 * Proxy 
-#Additional information: http://www.oodesign.com/proxy-pattern.html
+Additional information: http://www.oodesign.com/proxy-pattern.html
 
 * Interceptor Pattern
-#Additional information: http://kircher-schwanninger.de/michael/publications/ieee_internet.pdf
+Additional information: http://kircher-schwanninger.de/michael/publications/ieee_internet.pdf
 
 
 * Type Object Pattern(by Ralph Johnson & Bobby Woolf):<br>
@@ -15,7 +15,7 @@ application instance has a pointer to its corresponding type.
 Type Objects are usually used in Reflective Middleware to represente Metaobjects. In this context, "real objects" can delegate messages to their Type Objects, which implement the expected behavior. The real objects can also act as a Decorators, enhancing messages before forwarding them to the Type Object.
 ![The Type Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/TypeObjectPatternJohnson.jpg)
 <br>
-#Additional information: 
+Additional information: 
 http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 
 
@@ -23,4 +23,4 @@ http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 <br>
 This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.
 ![The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
-#Additional information: http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
+Additional information: http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
