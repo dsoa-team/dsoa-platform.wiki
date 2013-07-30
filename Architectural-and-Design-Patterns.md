@@ -1,12 +1,12 @@
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. In the sequence we present a small list of patterns that are used in Dsoa project. <br>
-*** Proxy Pattern**
+* ** Proxy Pattern**
 Additional information: http://www.oodesign.com/proxy-pattern.html
 
-*** Interceptor Pattern**
+* ** Interceptor Pattern**
 Additional information: http://kircher-schwanninger.de/michael/publications/ieee_internet.pdf
 
 
-*** Type Object Pattern(by Ralph Johnson & Bobby Woolf):<br>**
+* ** Type Object Pattern(by Ralph Johnson & Bobby Woolf):<br>**
 <p>Decouple instances from their classes so that those classes can be implemented as instances of a
 class. Type Object allows new "classes" to be created dynamically at runtime.
 The key to the Type Object pattern is two concrete classes, one whose instances represent the
@@ -19,7 +19,7 @@ Additional information:
 http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 
 
-*** Extension Objects Pattern(by Erich Gamma):**
+* ** Extension Objects Pattern(by Erich Gamma):**
 <br>
 This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.
 ![The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
