@@ -4,5 +4,5 @@ In order to implement an adaptive middleware, it is very usefull to kwown variou
 * Type Object # http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 * Extension Objects
 This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects.
-![The Extension Object Pattern](www.cin.ufpe.br/fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
+![The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
  # http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
