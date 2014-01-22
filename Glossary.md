@@ -1,8 +1,29 @@
-This is a pocket size glossary that intends to centralize the definition of some important terms used in the platform description. It is important to mention that those definitions were essentially collected (and eventually, adapted) from some relevant research references [S-CUBE].
-* Service-Based Applications (SBAs) 
-* Monitoring Mechanisms provide the actual realization of the methods for continuous observing
+This is a pocket size glossary that intends to centralize the definition of some important terms used in the platform description. It is important to mention that those definitions were essentially collected (and eventually, adapted) from some relevant research references [S-CUBE]. <br>
+* A **service-based application (SBA)** is composed by a number of possibly independent services, available in a network, which perform the desired functionalities of the architecture. Such services could be 
+provided by third parties, not necessarily by the owner of the service-based application. Note that a 
+service-based application shows a profound difference with respect to a component-based application: 
+while the owner of the component-based application also owns and controls its components, the owner 
+of a service-based application does not own, in general, the component services, nor it can control 
+their execution. <br> 
+* An **adaptable service-based application** is a service-based application augmented with a run time 
+control loop that monitors and modifies itself on the basis of adaptation strategies designed by the 
+system integrators. Notice that adaptations can be performed either because monitoring has revealed a 
+problem or because the application identifies possible optimizations or because its execution context 
+has changed. The context here may be defined by the set of services available to compose the service-
+based applications, the parameters and protocols being in place, user preferences, environment 
+characteristics (location, time).<br>
+* The **adaptation requirements** identify the aspects of the SBA model that are subject to change, and 
+what the expected outcome of the adaptation process is. In these regards, we can speak about the 
+functional SBA layer affected by the adaptation (i.e., service infrastructure issues, composition, or 
+business process model); objective of the adaptation (i.e., certain QoS characteristics, behavioral 
+model, user interface); whether only a particular application instance is changed or the whole 
+application model, etc.<br>
+* The **adaptation strategies or policies** identify the ways to achieve given adaptation 
+requirements. Depending on the type of requirements, the adaptation strategy may speak about re-
+execution and backtracking, (re-)binding, reconfiguration, (re-)negotiation, re-planning, etc.<br>
+* **Monitoring Mechanisms** provide the actual realization of the methods for continuous observing
 and detecting relevant Monitoring Events; they identify the “How?” dimension of the monitor-
-ing process.
-* Monitoring Events reify data about relevant happenings related to the application evolution and changes in its environment. These events deﬁne the “What?” dimension of the monitoring process: they are
+ing process.<br>
+* **Monitoring Events** reify data about relevant happenings related to the application evolution and changes in its environment. These events deﬁne the “What?” dimension of the monitoring process: they are
 used to indicate whether the SBA is executed and evolves in a normal mode, whether there are
-some deviations or even violations of the desired or expected functionality.
+some deviations or even violations of the desired or expected functionality.<br>
