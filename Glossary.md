@@ -27,3 +27,4 @@ ing process.<br>
 * **Monitoring Events** reify data about relevant happenings related to the application evolution and changes in its environment. These events deﬁne the “What?” dimension of the monitoring process: they are
 used to indicate whether the SBA is executed and evolves in a normal mode, whether there are
 some deviations or even violations of the desired or expected functionality.<br>
+* **Quality-Based Service Description** are quality documents published or exchanged by requesters and providers specifying quality requests and quality offers, respectively. In our platform, we also refer to these documents as non-functional requirement specifications.
