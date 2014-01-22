@@ -6,3 +6,5 @@ In order to introduce the platform, we start our journey through the worlds of d
 * [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
 * [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
 * [Service and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+
+<p>In such big universe there are so many languages that it is usually not easy to understand or be understood. To help us to bear this diversity, we centralize the definition of some important terms in our pocket [Glossary](https://github.com/dsoa-team/dsoa-platform/wiki/Glossary). 
