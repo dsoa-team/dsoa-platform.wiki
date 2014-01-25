@@ -28,3 +28,4 @@ ing process.<br>
 used to indicate whether the SBA is executed and evolves in a normal mode, whether there are
 some deviations or even violations of the desired or expected functionality.<br>
 * **Quality-Based Service Description** are quality documents published or exchanged by requesters and providers specifying quality requests and quality offers, respectively. In our platform, we also refer to these documents as non-functional requirement specifications.
+* **Quality Dimensions** _(aka **quality attributes, quality parameters, or quality characteristics**)_ are used to express "non-functional" capabilities or requirements of SBAs.
