@@ -6,7 +6,7 @@ In order to introduce the platform, we first motivate it by presenting its conte
 
 1. [Context and Motivation](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
 2. Related Work
-1.1 Self-Adaptive Component Models
+2.1 Self-Adaptive Component Models
     <ul>
       <li>[Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)</li>
     </ul>
