@@ -6,10 +6,6 @@ In order to introduce the platform, we first motivate it by presenting its conte
 
 1. [Context and Motivation](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
 2. Related Work
-  1. Self-Adaptive Component Models
-    * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
-  2. Models@Runtime
-    * Thomas Vogel
 3. Basic Concepts
 * [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
 * [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
