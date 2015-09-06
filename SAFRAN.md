@@ -5,7 +5,7 @@ In SAFRAN, application components can have an attached _adaptation manager_, whi
 
 As previously described, the triggering of an adaptation action is based on the occurrence of events, which can be internal, such as a method invocation, or external (related to the application context), such as memory allocation. In SAFRAN, those external events are triggered by WildCAT, which is uncharged of managing the context. The context elements are split in domains, which are modeled as trees of resources, each containing a set of attributes (name, value) pairs.
 
-Despite its contributions, we identified some important concerns related to SAFRAN. First, they present a limited discussion concerning eventual interference between rules. Second, their reconfiguration scripts are relatively low-level requiring an expert developer in order to implement them. In DSOA, we use models@runtime in order to raise the abstraction level and enable simplify the reconfiguration actions.
+Despite its contributions, we identified some important concerns related to SAFRAN. First, they present a limited discussion concerning eventual interference between rules. Second, their reconfiguration scripts are relatively low-level requiring an expert developer in order to implement them. Third, they can only adapt using predefined events, so it is not possible to combine these events in order to consider high-level events defined in accordance with application's needs. In DSOA, we use models@runtime in order to raise the abstraction level and enable simplify the reconfiguration actions.
 
 # References
 1. [An Aspect-Oriented Approach for Developing Self-Adaptive Fractal Components](http://link.springer.com/chapter/10.1007%2F11821946_6)
