@@ -11,4 +11,3 @@ Despite its contributions, we identified some important concerns related to SAFR
 1. [An Aspect-Oriented Approach for Developing Self-Adaptive Fractal Components](http://link.springer.com/chapter/10.1007%2F11821946_6)
 2. [WildCAT: a generic framework for context-aware applications] (http://dl.acm.org/citation.cfm?id=1101483)
 3. [FPath and FScript: Language support for navigation and reliable reconfiguration of Fractal architectures] (http://link.springer.com/article/10.1007/s12243-008-0073-y)
-4. [Flexible Reactive Capabilities in Component-Based Autonomic Systems] (http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=4488292&tag=1)
