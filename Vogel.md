@@ -7,6 +7,5 @@ In fact, they propose that this API is built based on various abstract runtime m
 A very interesting aspect concerning this approach is that it enables changing platform related aspects while keeping adaptation managers free from this kind of impact.
 
 # References
-[Incremental Model Synchronization for Efficient Run-Time Monitoring] (http://ceur-ws.org/Vol-509/paper_8.pdf)
-
-[Adaptation and Abstract Runtime Models](https://www.hpi.uni-potsdam.de/giese/misc/publications/pdf/VG10_p39-vogel.pdf)
+1. [Incremental Model Synchronization for Efficient Run-Time Monitoring] (http://ceur-ws.org/Vol-509/paper_8.pdf)
+2. [Adaptation and Abstract Runtime Models](https://www.hpi.uni-potsdam.de/giese/misc/publications/pdf/VG10_p39-vogel.pdf)
