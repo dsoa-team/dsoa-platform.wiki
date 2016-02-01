@@ -1,3 +1,4 @@
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
 # Fractal ECA
 Fractal ECA is an extension of the [Fractal Component Model](http://fractal.ow2.org/) in order to integrate a new rules model (comprising the rule definition model as well as the rule execution model). In this proposal, the rules and their semantic are represented as components, which can be dynamically modified through a reconfiguration process.
 
@@ -17,3 +18,4 @@ Despite the extensive theoretical discussion about rules execution, the paper do
 
 ## References
 1. [Flexible Reactive Capabilities in Component-Based Autonomic Systems] (http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=4488292&tag=1)
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
