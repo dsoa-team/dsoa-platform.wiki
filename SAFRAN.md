@@ -1,3 +1,4 @@
+# [Back to Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work)
 # SAFRAN (Self-Adaptive FRActal compoNents)
 SAFRAN is an extension to the Fractal Component Model in order to provide a dynamic platform that supports context-based self-adaptive applications. SAFRAN disseminates separation of concerns ideas proposing considering adaptation as an aspect, and so, enables a clear separation between business code and adaptation code. More specifically, the proposed solution basis itself on Event-based Aspect-Oriented Programming (EAOP), which uses _events_ as _pointcuts_ that indicate when the _adaptation policies_ (_advice_) should be triggered. In essence, the idea is similar to other solutions that propose the use of adaptation policies based on Event-Condition-Action (ECA) rules. 
 
