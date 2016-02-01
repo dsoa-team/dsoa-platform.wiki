@@ -5,4 +5,4 @@
   2. Models@Runtime
     * [David Garlan]
     * [Brice Morin] 
-    * [Thomas Vogel] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel)
+    * [Thomas Vogel] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
