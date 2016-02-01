@@ -1,2 +1,3 @@
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
 # Vogel
 Vogel proposes the use of MDE techniques in order to bear the semantic gap between the concepts found in the problem domain and those found in the solution domain. The core idea is that adaptation managers should be supported by a simple API, which basically embeds the concepts in the problem domain. This API is built based on abstract runtime models (referred to as target models), which could be automatically transformed to a low level model that comprises abstractions at the solution level (referred to as source model). 
