@@ -1,4 +1,5 @@
-[Back to Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work) -> # SAFRAN (Self-Adaptive FRActal compoNents)
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work)
+# SAFRAN (Self-Adaptive FRActal compoNents)
 SAFRAN is an extension to the Fractal Component Model in order to provide a dynamic platform that supports context-based self-adaptive applications. SAFRAN disseminates separation of concerns ideas proposing considering adaptation as an aspect, and so, enables a clear separation between business code and adaptation code. More specifically, the proposed solution basis itself on Event-based Aspect-Oriented Programming (EAOP), which uses _events_ as _pointcuts_ that indicate when the _adaptation policies_ (_advice_) should be triggered. In essence, the idea is similar to other solutions that propose the use of adaptation policies based on Event-Condition-Action (ECA) rules. 
 
 In SAFRAN, application components can have an attached _adaptation manager_, which uses ECA-based policies to guide the reconfiguration process. On those policies, the adaptation actions are written in _FScript_, a Domain Specific Language (DSL), which was especially proposed in order to have a controlled expressiveness, limiting reconfiguration actions in order to guarantee that the applications can not be lead to an inconsistent state. _FScript_ is a simple procedural language, which supports all the operations offered by the Fractal component model, including, component creation, architecture introspection and reconfiguration. An interesting point concerning _FScript_ is that it simplifies the navigation over the application architecture through the use of another embedded language, called _FPath_, which has a syntax similar to _XPath_. This same language can also be used to specify conditions over the events and their properties.
@@ -12,4 +13,4 @@ Despite its contributions, we identified some important concerns related to SAFR
 2. [WildCAT: a generic framework for context-aware applications] (http://dl.acm.org/citation.cfm?id=1101483)
 3. [FPath and FScript: Language support for navigation and reliable reconfiguration of Fractal architectures] (http://link.springer.com/article/10.1007/s12243-008-0073-y)
 
-[Back to Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work)
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work)
