@@ -3,4 +3,4 @@
     * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
     * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
   2. Models@Runtime
-    * Thomas Vogel
+    * [Thomas Vogel] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel)
