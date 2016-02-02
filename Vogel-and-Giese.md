@@ -6,17 +6,16 @@ To implement their ideas, they developed a transformation engine based on the Ec
 
 Another important contribution of these authors [3][4] consists in bringing the concept of megamodels to runtime. A megamodel is basically a model representing models (and metamodels) and relations between them as elements. In this context, the authors propose the use of megamodels to represent the relationship between the different models that usually compose the knowledge base used in the implementation of feedback loops. 
 
-In order to formalize their ideas, they identified and classified the models that are usually used at runtime in self-adaptive systems according to two different and complementary perspectives. The first one refers to the core purpose of the model. It is important to observe that in their categorization process, they considered any conceivable runtime model, regardless of whether they are causally connected to a running system or not. According to this perspective, models can be classified as:
+In order to formalize their ideas, they firstly identified and classified the models that are usually used at runtime in self-adaptive systems according to their core purposes. It is important to observe that in their categorization process, they considered any conceivable runtime model, regardless of whether they are causally connected to a running system or not. According to this perspective, models can be classified as:
 * Implementation models
 * Configuration and Architectural models
 * Context and Resources models
 * Configuration Space and Variability models
 * Rules, Strategies, Constraints, Requirements and Goals models
 
-Besides classifying runtime models, they identified typical relations between these models. They argue that these relations should also be kept explicitly at runtime in order to make them amenable for runtime analysis. As previously mentioned, the models that represent models and relations between them are referred to as megamodels. 
+Besides classifying runtime models, they identified typical relations between these models. In their vision, these relations are activities which take models as input and produce models as outputs. A model representing runtime activities and corresponding required/produced models is referred to as a _megamodel_. Considering the relevance of the information comprised in a megamodel from the point of view of runtime analyses, they propose that megamodels are kept at runtime. 
 
-In summary, they propose that megamodels are explicitly modeled and kept for use at runtime. In this particular context, it is necessary the proposition of a modeling language, which would be able to represent these relationships. In fact, they propose this language under the name of EUREMA (ExecUtable RuntimE MegAmodels) [5]. 
-
+The first step in the direction of specifying a megamodel is defining a modeling language, which would be able to represent models and the relations between them. In this context, the authors propose a new Domain Specific Modeling Language referred to as EUREMA (ExecUtable RuntimE MegAmodels) [5]. 
 
 
 # References
