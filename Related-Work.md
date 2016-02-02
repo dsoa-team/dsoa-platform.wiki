@@ -8,3 +8,4 @@
     * [Thomas Vogel] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
     * [Krikava]
     * [Hueber]
+    * [Weyns]
