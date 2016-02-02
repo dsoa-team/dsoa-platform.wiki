@@ -21,3 +21,6 @@ The first step in the direction of specifying a megamodel is defining a modeling
 # References
 1. [Incremental Model Synchronization for Efficient Run-Time Monitoring] (http://ceur-ws.org/Vol-509/paper_8.pdf)
 2. [Adaptation and Abstract Runtime Models](https://www.hpi.uni-potsdam.de/giese/misc/publications/pdf/VG10_p39-vogel.pdf)
+3. [The Role of Models and Megamodels at Runtime] (https://www.hpi.uni-potsdam.de/giese/misc/publications/pdf/VogelSG11_LNCS6627.pdf)
+4. [Toward Megamodels at Runtime] (http://ceur-ws.org/Vol-641/paper_14.pdf)
+5. [Model-Driven Engineering of Adaptation Engines for Self-Adaptive Software: Executable Runtime Megamodels] (https://publishup.uni-potsdam.de/opus4-ubp/files/6255/tbhpi66.pdf)
