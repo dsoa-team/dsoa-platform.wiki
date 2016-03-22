@@ -1,1 +1,0 @@
-K@RT: An Aspect-Oriented andModel-Oriented Framework for Dynamic Software Product Lines
