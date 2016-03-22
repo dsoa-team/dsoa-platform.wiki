@@ -22,3 +22,4 @@ In Model-Driven Engineering, the Object Constraint Language (OCL) is often used 
 * [Kermeta site] (http://www.kermeta.org/)
 * [Model Driven Language Engineering with Kermeta] (http://www.irisa.fr/triskell/publis/2010/Jezequel10b.pdf)
 * [Weaving Executability into Object-Oriented Meta-Languages] (http://www.kermeta.org/documents/articles/about_kermeta/bibfolder/Muller05a)
+* [Kermeta manual] (http://ecariou.perso.univ-pau.fr/cours/idm/docs/KerMeta-Manual.pdf)
