@@ -11,3 +11,4 @@ Kermeta complements EMOF with imperative and statically-typed action specificati
 
 ## References
 [Kermeta site] (http://www.kermeta.org/)
+[Weaving Executability into Object-Oriented Meta-Languages] (http://www.kermeta.org/documents/articles/about_kermeta/bibfolder/Muller05a)
