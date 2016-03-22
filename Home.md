@@ -6,7 +6,7 @@ In order to introduce the platform, we first motivate it by presenting its conte
 
 1. [Introduction](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
 2. [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work) 
-3. Basic Concepts
+3. [Basic Concepts] (https://github.com/dsoa-team/dsoa-platform/wiki/Basic Concepts)
 * [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
 * [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
 * [Service and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
