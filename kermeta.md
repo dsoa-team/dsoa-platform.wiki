@@ -1,4 +1,6 @@
-Kermeta uses aspects to define an executable meta-language which intends to extend EMOF in order to enable it to allow the specification of operation's semantic. The idea is that the extended version of EMOF meta-model, referred to as Executable EMOF, would correspond to a new M3-Level meta-model defining a modeling language that could be used to specify meta-models containing meta-data and meta-operations.
+Kermeta, a Kernel Meta-Modeling language and environment, is an EMF extension whose goal is to complement Eclipse off-the-shelf tools to obtain a complete environment for such DSMLs, including interpreters, compilers, pretty-printers and customizable editors.
+
+Kermeta uses aspects to define an executable meta-language which intends to extend EMOF in order to enable it to allow the specification of operation's semantic. The idea is that the extended version of EMOF meta-model, referred to as Executable EMOF, would correspond to a new M3-Level meta-model defining a modeling language that could be used to specify meta-models containing meta-data and meta-operations. In summary, Kermeta is a Kernel Meta-Modeling language and environment, whose goal is to complement Eclipse off-the-shelf tools to obtain a complete environment for such DSMLs, including interpreters, compilers, pretty-printers and customizable editors.
 
 Kermeta complements EMOF with imperative and statically-typed action specifications, which include the following control structures: 
 * Conditionals, loops and blocks. 
@@ -11,4 +13,5 @@ Kermeta complements EMOF with imperative and statically-typed action specificati
 
 ## References
 * [Kermeta site] (http://www.kermeta.org/)
+* [Model Driven Language Engineering with Kermeta] (http://www.irisa.fr/triskell/publis/2010/Jezequel10b.pdf)
 * [Weaving Executability into Object-Oriented Meta-Languages] (http://www.kermeta.org/documents/articles/about_kermeta/bibfolder/Muller05a)
