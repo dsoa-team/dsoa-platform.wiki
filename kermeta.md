@@ -10,5 +10,5 @@ Kermeta complements EMOF with imperative and statically-typed action specificati
 * A limited form of lambda expressions which correspond to the implementation of OCL-like iterators such as collect, select or reject on collections.
 
 ## References
-[Kermeta site] (http://www.kermeta.org/)
-[Weaving Executability into Object-Oriented Meta-Languages] (http://www.kermeta.org/documents/articles/about_kermeta/bibfolder/Muller05a)
+* [Kermeta site] (http://www.kermeta.org/)
+* [Weaving Executability into Object-Oriented Meta-Languages] (http://www.kermeta.org/documents/articles/about_kermeta/bibfolder/Muller05a)
