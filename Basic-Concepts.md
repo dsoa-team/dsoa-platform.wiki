@@ -6,3 +6,5 @@ There are lots of basic concepts that should be investigated in order to underst
       * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
     * Executable Meta-Models (including behaviour)
       * [Kermeta] (https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
+  2. DSL Integration
+    * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
