@@ -1,4 +1,5 @@
 1. Introdução
+
 A reflexão em um sistema computacional está associada a capacidade deste sistema de possuir uma representação interna do próprio sistema que pode ser inspecionada ou modificada com a finalidade de promover uma adaptação no sistema em execução.  Nesse contexto, o processo de representação dos elementos do sistema é chamado de reificação. A relação entre a representação e o próprio sistema de forma que as alterações em um sejam refletidas no outro é chamada de conexão causal. Em geral, a representação exposta pelos sistemas reflexivos incluem tanto aspectos referentes ao seu estado quanto ao comportamento. Estas características particulares tornam o mecanismo de reflexão fundamental no projeto de sistemas adaptativos.
 
 A arquitetura dos sistemas reflexivos é normalmente estruturada em níveis. O nível mais baixo na hierarquia é o nível base que é composto por um conjunto de entidades responsáveis por realizar as funcionalidades do ponto de vista do negócio. Do ponto de vista conceitual, o nível base pode ser visto como sendo composto pelas computações de negócio e por um modelo do domínio. 
