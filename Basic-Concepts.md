@@ -11,3 +11,5 @@ There are lots of basic concepts that should be investigated in order to underst
       * [Kermeta Workbench] (http://arxiv.org/pdf/1306.0760.pdf)
   4. DSL Integration
     * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
+  5. Component Models
+    * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/serviceComponentModels)
