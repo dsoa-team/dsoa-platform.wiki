@@ -12,4 +12,4 @@ There are lots of basic concepts that should be investigated in order to underst
   4. DSL Integration
     * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
   5. Component Models
-    * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/serviceComponentModels)
+    * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
