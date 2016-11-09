@@ -4,4 +4,5 @@ Dentre os primeiros trabalhos apresentando a combinação dos conceitos presente
 
 De forma concreta, a proposta de Cervantes introduz o padrão arquitetural SOA como mecanismo de integração de componentes, reduzindo o acoplamento entre os elementos que compõem as aplicações. Nesse contexto, a adição, remoção e substituição de componentes podem ser tratadas dinamicamente por um ambiente de execução a partir das informações definidas pelo desenvolvedor, as quais são separadas da lógica de negócio das aplicações.
 
-References
+## References
+* [Service Binder] (http://link.springer.com/chapter/10.1007/978-3-540-24774-6_13#close)
