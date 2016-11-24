@@ -13,6 +13,5 @@ Despite those similarities, there are important differences. Firstly, DSOA model
 References:
 
 1. [Parra 2009] (http://www.labri.fr/perso/xblanc/data/papers/SPLC09.pdf "Context Awareness for Dynamic Service-Oriented Product Lines")
-
 2. [Parra 2011] (https://hal.inria.fr/inria-00564592/document "Unifying design and runtime software adaptation using aspect models")
 
