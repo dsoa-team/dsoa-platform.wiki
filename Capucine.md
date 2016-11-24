@@ -11,6 +11,8 @@ This proposal has some similarities with DSOA platform. Firstly, Secondly, both 
 Despite those similarities, there are important differences. Firstly, DSOA models are transported to runtime (aka models@runtime) and used to drive the adaptation process, while the Capucine are used to generate reconfiguration scripts. Secondly, while Capucine address context-aware applications, DSOA intends to support QoS-aware Service-Based Applications (QSBAs).
 
 References:
+
 1. [Parra 2009] (http://www.labri.fr/perso/xblanc/data/papers/SPLC09.pdf "Context Awareness for Dynamic Service-Oriented Product Lines")
+
 2. [Parra 2011] (https://hal.inria.fr/inria-00564592/document "Unifying design and runtime software adaptation using aspect models")
 
