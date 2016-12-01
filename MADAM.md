@@ -12,4 +12,4 @@ MADAM and DSOA share important concepts and mechanisms, as they use two distinct
 Despite these similarities, there are also important differences. In DSOA quality of services is the driving factor of the adaptation process. Consequently, DSOA defines a language to define quality characteristics and to conect quality metrics to high level events. Even more, in DSOA quality and event models are represented at runtime enabling managers to redefine the metrics and corresponding computation algorithms.
 
 ## References
-http://dl.acm.org/citation.cfm?id=1128711
+1. [Floch et. al 2006] (http://dl.acm.org/citation.cfm?id=1128711 "Using Architecture Models for Runtime Adaptability")
