@@ -13,3 +13,4 @@ As DSOA, MUSIC platform defines a language that is used to model QoS-Aware Servi
 
 ## References
 1. [Hallsteinsen et. al 2012] (http://www.sciencedirect.com/science/article/pii/S0164121212002245 "A development framework and methodology for self-adapting applications in ubiquitous computing environments")
+2. [Rounoy et. al 2012] (http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_9 "MUSIC: Middleware Support for Self-Adaptation in Ubiquitous and Service-Oriented Environments")
