@@ -1,5 +1,5 @@
 [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
-# K@RT: An Aspect-Oriented andModel-Oriented Framework for Dynamic Software Product Lines
+# K@RT: An Aspect-Oriented and Model-Oriented Framework for Dynamic Software Product Lines
 K@art is a generic and extensible framework for managing dynamic component-based applications. It comprises three core parts:
 * A generic and extensible meta-model for describing running system at a high-level abstraction. This generic model is platform independent but can be easily mapped to reflective component models.
 * A set of meta-aspects that extends the generic metamodel with constraint checking, supervising and connections with execution platforms. The aspects are introduced using [Kermeta](https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
