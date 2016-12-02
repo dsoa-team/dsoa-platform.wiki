@@ -1,5 +1,8 @@
 # Related Work
-  1. Reference Models: De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
+  1.Modelling Dimensions:
+    * [Weyns] J. Andersson, R. de Lemos, S. Malek, and D. Weyns, Modeling Dimensions of Self-Adaptive Software Systems, 2009.
+
+  2.Reference Models: De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
     * [ACRA]
     * [FORMS]
     * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
