@@ -1,3 +1,5 @@
+[Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
+
 This is a pocket size glossary that intends to centralize the definition of some important terms used in the platform description. It is important to mention that those definitions were essentially collected (and eventually, adapted) from some relevant research references [S-CUBE]. <br>
 * A **service-based application (SBA)** is composed by a number of possibly independent services, available in a network, which perform the desired functionalities of the architecture. Such services could be 
 provided by third parties, not necessarily by the owner of the service-based application. Note that a 
