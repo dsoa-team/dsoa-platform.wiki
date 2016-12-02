@@ -9,10 +9,10 @@ Nowadays, there is an increasing demand for software systems that are able to re
 Together, these technologies compose the technological foundation that is used in DSOA, our innovative platform that supports the execution of _QoS-aware Service-Based Applications_ (QSBAs). In the sequence, each of those technologies are discussed separately.
 
   1. [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
-  2. Components
-    * Component Models
-      * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
-  3. [Service and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+  2. Components and Services
+    * [Components and Component Models]
+    * [Service and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+    * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
   3. [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
   4. [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
   5. Meta-Modeling and Models@runtime
