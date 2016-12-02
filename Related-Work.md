@@ -1,5 +1,6 @@
 # Related Work
   0. Reference Models
+
 Um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos.
     * [IBM-ACRA]
     * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
