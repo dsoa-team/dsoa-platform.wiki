@@ -1,5 +1,5 @@
 # Related Work
-  1. Reference Models: Um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos.
+  1. Reference Models: De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de padronizar a separação entre código de negócio e de gerenciamento da adaptação, dentre eles destacando-se os seguintes:
     * [ACRA]
     * [FORMS]
     * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
@@ -17,5 +17,9 @@
     * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
     * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
     * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
+
+#References
+[Bass 2003] Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second
+edn. Addison-Wesley, Reading, Mass (2003)
 
 
