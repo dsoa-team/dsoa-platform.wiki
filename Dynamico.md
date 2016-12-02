@@ -3,9 +3,7 @@
 
 Dynamico is a reference model for engineering adaptive software that helps guaranteeing the coherence of (i) adaptation mechanisms with respect to changes in adaptation goals; and (ii) monitoring mechanisms with respect to changes in both adaptation goals and adaptation mechanisms [Dynamico 2013].
 
-Quando os requisitos de informação de contexto evoluem ao longo do tempo e não somente em função de mudanças no ambiente, mas também como resultado de uma evolução no sistema adaptativo e seus requisitos, a infraestrutura de monitoração também deve ser capaz de evoluir dinamicamente, ou seja, deve ser ela própria auto-adaptativa. Visando estruturar os conhecimentos necessários para elaboração de sistemas com tais características, Villegas et. al propõe DYNAMICO (Dynamic Adaptive, Monitoring and Control Objectives Model), um modelo de referência organizado através de três tipos de laços de controle responsáveis por gerenciar os objetivos de controle, a adaptação do sistema e a infraestrutura de monitoração dinâmica, ressaltando assim a importância de se abordar todos esses aspectos no projeto de um sistema adaptativo.
-
-
+Quando os requisitos de informação de contexto evoluem ao longo do tempo não somente em função de mudanças no ambiente, mas também como resultado de uma evolução no sistema adaptativo e seus requisitos, a infraestrutura de monitoração também deve ser capaz de evoluir dinamicamente, ou seja, deve ser ela própria auto-adaptativa. Visando estruturar os conhecimentos necessários para elaboração de sistemas com tais características, Villegas et. al propõe DYNAMICO (Dynamic Adaptive, Monitoring and Control Objectives Model), um modelo de referência organizado através de três tipos de laços de controle responsáveis por gerenciar os objetivos de controle, a adaptação do sistema e a infraestrutura de monitoração dinâmica, ressaltando assim a importância de se abordar todas essas dimensões no projeto de um sistema adaptativo. Além de definir os três laços de controle, DYNAMICO define os elementos e funcionalidades que são necessários para implementar cada um deles. 
 
 
 
