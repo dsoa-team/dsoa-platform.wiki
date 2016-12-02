@@ -1,8 +1,9 @@
 [Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
 
 # Related Work
-  1. **Modelling Dimensions:**
-    * [Weyns 2009]
+  1. **Modelling Dimensions and Design Space**
+    * [Weyns 2009] (http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_2 "Modeling Dimensions of Self-Adaptive Software Systems")
+    * [de Lemos 2013] (http://link.springer.com/chapter/10.1007/978-3-642-35813-5_1 "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
 
   2. **Reference Models:** De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
     * [ACRA]
