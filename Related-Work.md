@@ -24,8 +24,8 @@
     * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
 
 #References
-[Bass 2003] Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second
+  * [Bass 2003] Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second
 edn. Addison-Wesley, Reading, Mass (2003)
-[Weyns 2009]  J. Andersson, R. de Lemos, S. Malek, and D. Weyns, Modeling Dimensions of Self-Adaptive Software Systems (2009).
+  * [Weyns 2009]  J. Andersson, R. de Lemos, S. Malek, and D. Weyns, Modeling Dimensions of Self-Adaptive Software Systems (2009).
 
 
