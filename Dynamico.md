@@ -10,7 +10,7 @@ Quando os requisitos de informação de contexto evoluem ao longo do tempo não 
 
 Esse laços são representados na figura abaixo extraída diretamente do paper. Assim, Dynamico promove a separação de preocupações e destaca a importância de se abordar todas essas dimensões no projeto de um sistema adaptativo.
 
-
+![Dynamico](https://github.com/dsoa-team/Thesis/blob/master/Dynamico.png)
 
 Além de definir os três laços de controle, DYNAMICO define os elementos e funcionalidades que são necessários para implementar cada um deles. Essa definição é realizada a partir da fusão do laço clássico de controle com o modelo MAPE-K proposto pela IBM. 
 
