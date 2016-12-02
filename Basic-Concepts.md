@@ -11,7 +11,7 @@ Together, these technologies compose the technological foundation that is used i
   1. [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
   2. Components and Services
     * [Components and Component Models]
-    * [Service and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+    * [Services and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
     * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
   3. [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
   4. [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
