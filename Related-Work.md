@@ -5,6 +5,7 @@
     1. **Modelling Dimensions and Design Space**
       * [Weyns 2009] (http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_2 "Modeling Dimensions of Self-Adaptive Software Systems")
       * [de Lemos 2013] (http://link.springer.com/chapter/10.1007/978-3-642-35813-5_1 "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
+      * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
 
     2. **Reference Models:** 
 
