@@ -6,7 +6,7 @@ Dynamico é um modelo de referência para a engenharia de software adaptativo qu
 Quando os requisitos de informação de contexto evoluem ao longo do tempo não somente em função de mudanças no ambiente, mas também como resultado de uma evolução no sistema adaptativo e seus requisitos, a infraestrutura de monitoração também deve ser capaz de evoluir dinamicamente, ou seja, deve ser ela própria auto-adaptativa. Visando estruturar os conhecimentos necessários para elaboração de sistemas com tais características, Villegas et. al propõe DYNAMICO (Dynamic Adaptive, Monitoring and Control Objectives Model), um modelo de referência organizado através de três laços de controle:
   - Laço de Controle de Objetivos: responsável por gerenciar os objetivos que guiam a adaptação do sistema
   - Laço de Controle de Adaptação: responsável por gerir a adaptação do sistema em si
-  - Laço de Controle de Monitoração: responsável por adaptar o mecanismo de adaptação tornando-o dinâmico
+  - Laço de Controle de Monitoração: responsável por adaptar o mecanismo de monitoração tornando-o dinâmico
 
 Esse laços são representados na figura abaixo extraída diretamente do paper. Assim, Dynamico promove a separação de preocupações e destaca a importância de se abordar todas essas dimensões no projeto de um sistema adaptativo.
 
