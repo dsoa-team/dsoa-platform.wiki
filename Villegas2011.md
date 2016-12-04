@@ -1,7 +1,7 @@
 [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
 # A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems
 
-Villegas et. at propõe um _framework_ para a avaliação de sistemas auto-adaptativos baseado em oito dimensões:
+Villegas et. at propõe um _framework_ para a avaliação de sistemas auto-adaptativos. O primeiro passo para a elaboração deste _framework_ correspondeu a uma avaliação e classificação dos trabalhos na área com base em 8 dimensões:
   * Objetivo da adaptação: corresponde à motivação para o uso da auto-adaptação
   * Entrada de referência: corresponde à especificação de valores de referência que devem ser observados e mantidos no sistema gerenciado pelo gerente de adaptação. De forma geral, a especificação da entrada de referência pode se ser realizada através de:
     * Valor único de referência
@@ -34,6 +34,7 @@ Villegas et. at propõe um _framework_ para a avaliação de sistemas auto-adapt
   * Mecanismo de avaliação: analisa a estratégia proposta para a avaliação da solução de adaptação (e.g. cenários de exemplo e testes em ambientes reais ou simulados).
   * Indicadores chave de performance (_KPIs_)
 
+A partir desta classificação, Villegas indentificou que a avaliação das propostas deveria ser realizada em função das propriedades de adaptação. Contudo, muitas destas propriedades não podem ser avaliadas/mensuradas diretamente. Neste contexto, Villegas propõe que estas propriedades sejam avaliadas em função de um conjunto de atributos de qualidade que podem ser mensurados e apresenta o mapeamento destas propriedades de adaptação para atributos de qualidade. Finalmente, são apresentadas métricas de qualidade que podem ser utilizadas na avaliação desses atributos. 
 
 # References
 [Villegas 2011] (https://hal.inria.fr/inria-00578337 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
