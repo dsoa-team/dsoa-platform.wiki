@@ -39,6 +39,7 @@ some deviations or even violations of the desired or expected functionality.<br>
 risks of goal violation, as well as the identification of plausible symptoms
 that provide evidence to necessitate adaptation eventually.
 * **Modelos de Referência**:  De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
+
 # References
 [Villegas 2013] (DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive
 Software Systems)
