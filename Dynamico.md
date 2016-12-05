@@ -1,7 +1,7 @@
 [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
 # Dynamico
 
-Dynamico é um modelo de referência para a engenharia de software adaptativo que ajuda a garantir a coerência entre (i) mecanismos de adaptação com relação a mudanças nos objetivos; e (ii) mecanismos de monitoração com relação a mudanças tanto nos objetivos quanto nos mecanismos de monitoração [Dynamico 2013].
+Dynamico é um modelo de referência para a engenharia de software adaptativo que ajuda a garantir a coerência entre (i) mecanismos de adaptação com relação a mudanças nos objetivos; e (ii) mecanismos de monitoração com relação a mudanças tanto nos objetivos quanto nos mecanismos de adaptação [Dynamico 2013].
 
 Quando os requisitos de informação de contexto evoluem ao longo do tempo não somente em função de mudanças no ambiente, mas também como resultado de uma evolução no sistema adaptativo e seus requisitos, a infraestrutura de monitoração também deve ser capaz de evoluir dinamicamente, ou seja, deve ser ela própria auto-adaptativa. Visando estruturar os conhecimentos necessários para elaboração de sistemas com tais características, Villegas et. al propõe DYNAMICO (Dynamic Adaptive, Monitoring and Control Objectives Model), um modelo de referência organizado através de três laços de controle:
   - Laço de Controle de Objetivos (CO-FL: _Control Objective Feedback Loop_): responsável por gerenciar os objetivos que guiam a adaptação do sistema e os requisitos de monitoração que são necessários para garantir que esses objetivos possam ser atingidos
