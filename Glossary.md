@@ -41,5 +41,4 @@ that provide evidence to necessitate adaptation eventually.
 * **Modelos de Referência**:  De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
 
 # References
-[Villegas 2013] (DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive
-Software Systems)
+[Villegas 2013] (https://hal.inria.fr/hal-00713315 "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
