@@ -41,6 +41,5 @@ that provide evidence to necessitate adaptation eventually.
 * **Modelos de Referência**:  De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
 
 # References
-* [Bass 2003] Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second
-edn. Addison-Wesley, Reading, Mass (2003)
+* [Bass 2003] (https://books.google.com.br/books/about/Software_Architecture_in_Practice.html?id=mdiIu8Kk1WMC&redir_esc=y "Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second edn. Addison-Wesley, Reading, Mass (2003)")
 * [Villegas 2013] (https://hal.inria.fr/hal-00713315 "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
