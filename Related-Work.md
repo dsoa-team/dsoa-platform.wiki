@@ -5,16 +5,16 @@
     1. **Modeling Dimensions and Design Space**
       * [Weyns 2009] (https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-of-Self-Adaptive-Software-Systems)
       * [de Lemos 2013] (http://link.springer.com/chapter/10.1007/978-3-642-35813-5_1 "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
-      * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas-2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
 
     2. [**Reference Models:** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Glossary)
 
       No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
       * [ACRA]
       * [FORMS] (https://github.com/dsoa-team/dsoa-platform/wiki/FORMS "FORMS: Unifying Reference Model for Formal Specification of Distributed Self-Adaptive Systems")
+      * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
 
     3. Evaluation Frameworks
-      * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
+      * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas-2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
   
   2. **Quality Models**
 
