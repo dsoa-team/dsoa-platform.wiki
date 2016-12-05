@@ -10,7 +10,7 @@
   * Observação: engloba as decisões concernentes ao proceso de monitoração, incluíndo: _que_ informação deve ser monitorada, _como_ e _quando_ essa informação pode ser obtida, e de que forma ela pode ser _processada_ (e.g. filtrada, agrupada, etc.). Outra dimensão fundamental diz respeito a quando o mecanismo de adaptação deve ser acionado.
   * Representação: compreende as dimensões relacionadas à representação do sistema em _tempo de execução_, incluíndo decisões acerca de _que_ informação sobre o sistema e seus componentes deve estar disponível, além de _como_ essa informação deve ser representada. 
   * Controle: compreende as decisões relacionadas à tomada de decisão em tempo de execução. Uma dimensão essencial diz respeito à identificação dos laços de controle que compõem o sistema auto-adaptativo e à forma de interação entre esses laços. Uma descrição mais elaborada dessas dimensões é apresentada em [Brun et al. 2010] e deu origem aos diferentes [_modelos de referência_](https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models) utilizados na estruturação dos sistemas auto-adaptativos. Outra dimensão importante desta categoria busca representar as opções relacionadas aos mecanismos de adaptação disponíveis, incluíndo adaptação paramétrica e composicional [Mckinley 2004].
-  * 
+  * Identificação: 
   
 #References
   * [Andersson et al.2009](http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_2 "Modeling Dimensions of Self-Adaptive Software Systems")
