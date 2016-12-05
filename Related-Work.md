@@ -8,6 +8,7 @@
       * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas-2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
 
     2. [**Reference Models:** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Glossary)
+
       No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
       * [ACRA]
       * [FORMS]
@@ -35,8 +36,6 @@
 
 
 #References
-  * [Bass 2003] Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second
-edn. Addison-Wesley, Reading, Mass (2003)
   * [Weyns 2009]  J. Andersson, R. de Lemos, S. Malek, and D. Weyns, Modeling Dimensions of Self-Adaptive Software Systems (2009).
 
 
