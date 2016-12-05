@@ -3,8 +3,8 @@
 # Related Work
   1. Engineering Self-Adaptive Systems
     1. **Modeling Dimensions and Design Space**
-      * [Weyns 2009] (https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-of-Self-Adaptive-Software-Systems)
-      * [de Lemos 2013] (http://link.springer.com/chapter/10.1007/978-3-642-35813-5_1 "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
+      * [Modeling Dimensions] (https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-of-Self-Adaptive-Software-Systems)
+      * [Design Space] (https://github.com/dsoa-team/dsoa-platform/wiki/Design-Space "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
 
     2. [**Reference Models:** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Glossary)
 
