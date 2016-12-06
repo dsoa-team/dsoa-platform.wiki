@@ -16,7 +16,7 @@ de aplicações auto-adaptativas é uma atividade complexa e requer um vasto
 conhecimento envolvendo técnicas de modelagem e reflexão, paradigmas de desenvolvimento,
 padrões arquiteturais e de projeto.
 
-# Reasoning About the Design Space
+# Refletindo sobre o Espaço de Projeto
 O conceito de espaço de projeto e as várias dimensões correspondentes foram fundamentais na concepção da plataforma DSOA uma vez que auxiliaram a identificação das várias decisões a serem tomadas e a definir o escopo da solução proposta. No restante dessa seção utilizaremos os grupos de dimensões propostos por [] como referência para apresentar as decisões correspondentes adotadas no projeto.
 
 ## Observação:
