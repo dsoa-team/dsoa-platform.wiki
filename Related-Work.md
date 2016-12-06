@@ -3,7 +3,7 @@
 # Related Work
   1. Engineering Self-Adaptive Systems
     1. **[Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)**
-    2. [**Reference Models:** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Glossary)
+    2. [**Reference Models:** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
 
     3. Evaluation Frameworks
       * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas-2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
