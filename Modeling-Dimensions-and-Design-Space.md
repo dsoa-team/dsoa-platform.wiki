@@ -17,4 +17,4 @@
   * [Andersson et al.2009](http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_2 "Modeling Dimensions of Self-Adaptive Software Systems")
   * [Brun et al. 2010](http://link.springer.com/chapter/10.1007%2F978-3-642-02161-9_3 "Engineering self-adaptive systems through feedback loops")
   * [Lemos et al. 2013](http://link.springer.com/chapter/10.1007/978-3-642-35813-5_1 "Software Engineering for Self-Adaptive Systems: A Second Research Roadmap")
-  * [Mckinley et al. 2004](http://dl.acm.org/citation.cfm?id=1008762 "Composing Adaptive Software")
+
