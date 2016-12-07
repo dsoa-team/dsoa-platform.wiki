@@ -16,5 +16,5 @@ A linguagem SAS é definida através de um meta-modelo que pode ser dividido em 
 
 
 #References
-*[Esfahani 2009] (http://cs.gmu.edu/~menasce/papers/Models2009.pdf "A Modeling Language for Activity-Oriented Composition of Service-Oriented Software Systems")
-*[Menascé 2011] (https://www.computer.org/csdl/mags/so/2011/06/mso2011060078-abs.html)
+  *[Esfahani 2009] (http://cs.gmu.edu/~menasce/papers/Models2009.pdf "A Modeling Language for Activity-Oriented Composition of Service-Oriented Software Systems")
+  *[Menascé 2011] (https://www.computer.org/csdl/mags/so/2011/06/mso2011060078-abs.html)
