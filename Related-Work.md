@@ -10,6 +10,7 @@
     * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
     * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
     * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
+    * [SASSY] (https://github.com/dsoa-team/dsoa-platform/wiki/SASSY)
 
   3. **Models@Runtime:**
  
