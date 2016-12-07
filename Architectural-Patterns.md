@@ -1,6 +1,11 @@
+# Padrões Arquiteturais e  de Projeto
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. 
 
-In the sequence we present a small list of patterns that are used in Dsoa project. <br>
+## Padrões Arquiteturais
+* [MAPE-K]
+
+## Padrões de Projeto
+In the sequence we present a small list of design patterns that are used in Dsoa project. <br>
 * **Proxy Pattern**
 Additional information: http://www.oodesign.com/proxy-pattern.html
 
@@ -15,7 +20,7 @@ The key to the Type Object pattern is two concrete classes, one whose instances 
 application’s instances and another whose instances represent types of application instances. Each
 application instance has a pointer to its corresponding type.</p>
 <p>Type Objects are usually used in Reflective Middleware to represente Metaobjects. In this context, "real objects" can delegate messages to their Type Objects, which implement the expected behavior. The real objects can also act as a Decorators, enhancing messages before forwarding them to the Type Object.</p>
-![The Type Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/TypeObjectPatternJohnson.jpg)
+[The Type Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/TypeObjectPatternJohnson.jpg)
 <br>
 Additional information: 
 http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
@@ -24,5 +29,5 @@ http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
 * **Extension Objects Pattern(by Erich Gamma):**
 <br>
 <p>This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.</p>
-![The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
+[The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
 Additional information: http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf
