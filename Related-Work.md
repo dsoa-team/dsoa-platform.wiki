@@ -8,7 +8,6 @@
     3. [**Padrões Arquiteturais**] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Patterns)
 
     4. [**Modelos de Avaliação**] (https://github.com/dsoa-team/dsoa-platform/wiki/Evaluation-Frameworks)
-      * [Villegas 2011] (https://github.com/dsoa-team/dsoa-platform/wiki/Villegas-2011 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
   
   2. **Quality Models**
 
