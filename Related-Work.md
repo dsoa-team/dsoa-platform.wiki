@@ -5,6 +5,7 @@
   1. **Quality Models**
 
   2. **Self-Adaptive Platforms**
+    * [Rainbow](https://github.com/dsoa-team/dsoa-platform/wiki/Rainbow)
     * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
     * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
     * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
