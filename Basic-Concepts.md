@@ -14,7 +14,7 @@ Together, these technologies compose the technological foundation that is used i
     * [Services and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
     * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
   3. [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
-  4. [Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
+  4. [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
   5. Meta-Modeling and Models@runtime
     * Structural Meta-Models
       * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
