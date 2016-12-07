@@ -1,4 +1,4 @@
-[Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
 
 ### Distributed Systems and Middleware
 Developing a distributed application envolves lots of different activities that are not directly related to the domain problem. In this scenario, it is not difficult to see applications on which the business code is tangled to communication aspects such as connection management and parameter marshalling. 
