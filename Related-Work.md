@@ -1,23 +1,16 @@
 [Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
 
 # Related Work
-  1. Engineering Self-Adaptive Systems
-    1. **[Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)**
-    2. [**Modelos de Referência** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
-
-    3. [**Padrões Arquiteturais**] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Patterns)
-
-    4. [**Modelos de Avaliação**] (https://github.com/dsoa-team/dsoa-platform/wiki/Evaluation-Frameworks)
   
-  2. **Quality Models**
+  1. **Quality Models**
 
-  3. **Self-Adaptive Platforms**
+  2. **Self-Adaptive Platforms**
     * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
     * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
     * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
     * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
 
-  4. **Models@Runtime:**
+  3. **Models@Runtime:**
  
     Adaptive systems are usually build to deal with settings where the user requirements and environment conditions vary dynamically. In those contexts, a very adopted solution is to use models to transfer information from the design to runtime. These models are referred to as models@runtime, and some very relevant ones are analyzed in the following links.
     * [David Garlan]
