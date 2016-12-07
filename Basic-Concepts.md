@@ -8,19 +8,28 @@ Nowadays, there is an increasing demand for software systems that are able to re
 
 Together, these technologies compose the technological foundation that is used in DSOA, our innovative platform that supports the execution of _QoS-aware Service-Based Applications_ (QSBAs). In the sequence, each of those technologies are discussed separately.
 
-  1. [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
-  2. Components and Services
-    * [Components and Component Models]
-    * [Services and Service Composition](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
-    * [Service Component Models] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
-  3. [Dystributed Systems and Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
-  4. [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
-  5. Meta-Modeling and Models@runtime
-    * Structural Meta-Models
-      * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
-    * Action Languages
-      * [Kermeta] (https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
-    * Language Workbenches (environments to support DSL development integrating abstract syntax, concrete syntax and semantics)
-      * [Kermeta Workbench] (http://arxiv.org/pdf/1306.0760.pdf)
-    * DSL Integration
-      * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
+  1. [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
+  2. Enabling Technologies
+    * [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
+    * [Components Orientation]
+    * [Service Orientation](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+    * [Service Component Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
+    * [Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
+  3. Engineering Self-Adaptive Systems
+    1. **[Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)**
+
+    2. [**Modelos de Referência** ] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
+
+    3. [**Padrões Arquiteturais**] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Patterns)
+
+    4. [**Modelos de Avaliação**] (https://github.com/dsoa-team/dsoa-platform/wiki/Evaluation-Frameworks)
+  
+    5. Meta-Modeling and Domain Specific Languages
+      * Structural Meta-Models
+        * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
+      * Action Languages
+        * [Kermeta] (https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
+      * Language Workbenches (environments to support DSL development integrating abstract syntax, concrete syntax and semantics)
+        * [Kermeta Workbench] (http://arxiv.org/pdf/1306.0760.pdf)
+      * DSL Integration
+        * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
