@@ -15,6 +15,15 @@ Together, these technologies compose the technological foundation that is used i
     * [Service Orientation](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
     * [Service Component Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
     * [Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
+    * [Meta-Modeling]
+      * Structural Meta-Models
+        * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
+      * Action Languages
+        * [Kermeta] (https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
+      * Language Workbenches (environments to support DSL development integrating abstract syntax, concrete syntax and semantics)
+        * [Kermeta Workbench] (http://arxiv.org/pdf/1306.0760.pdf)
+      * DSL Integration
+        * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
   3. Engineering Self-Adaptive Systems
     1. **[Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)**
 
@@ -24,12 +33,3 @@ Together, these technologies compose the technological foundation that is used i
 
     4. [**Modelos de Avaliação**] (https://github.com/dsoa-team/dsoa-platform/wiki/Evaluation-Frameworks)
   
-    5. Meta-Modeling and Domain Specific Languages
-      * Structural Meta-Models
-        * [Eclipse Modeling Framework] (http://www.eclipse.org/modeling/emf/)
-      * Action Languages
-        * [Kermeta] (https://github.com/dsoa-team/dsoa-platform/wiki/kermeta)
-      * Language Workbenches (environments to support DSL development integrating abstract syntax, concrete syntax and semantics)
-        * [Kermeta Workbench] (http://arxiv.org/pdf/1306.0760.pdf)
-      * DSL Integration
-        * [Melange] (https://github.com/dsoa-team/dsoa-platform/wiki/melange)
