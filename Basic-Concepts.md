@@ -11,8 +11,8 @@ Together, these technologies compose the technological foundation that is used i
   1. [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
   2. Enabling Technologies
     * [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
-    * [Components Orientation]
-    * [Service Orientation](https://github.com/dsoa-team/dsoa-platform/wiki/Service-and-Service-Composition)
+    * [Components Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Component-Orientation)
+    * [Service Orientation](https://github.com/dsoa-team/dsoa-platform/wiki/Service-Orientation)
     * [Service Component Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
     * [Middleware](https://github.com/dsoa-team/dsoa-platform/wiki/Middleware)
     * [Meta-Modeling](https://github.com/dsoa-team/dsoa-platform/wiki/Meta-Modeling)
