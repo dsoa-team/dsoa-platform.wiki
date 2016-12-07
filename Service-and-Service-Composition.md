@@ -3,7 +3,7 @@ According to the [w3c definition](http://www.w3.org/TR/ws-arch/#service), a serv
 
 In service-orientated computing (SOC) paradigm, services are considered reusable elements that can be connected to assemble applications or higher level services. The central idea is to promote the development of low-coupled solutions based on the dynamic discovery and binding of services, which results from the utilization of an architectural pattern reffered to as Service Oriented Architecture. This pattern is centered around of three elements (Figure 1): service provider, service requester (consumer), and service registry. The service provider is responsible for supplying a service implementation and for publishing a corresponding description in a service registry. The service consumer discovers alternative services based on a service description, select one of them, and bind to it in order to be able to make a request. Finally, the registry acts as an intermediator storing service descriptions and references, and offering a discovery API to their potential consumers. In this scenario, we say that SOA favors loose coupling once that the only information that is shared between consumers and providers is that contained in the service description.
 
-![Service-Oriented Architecture](http://cin.ufpe.br/~fns/dsoa/images/SOA.jpg)
+[Service-Oriented Architecture](http://cin.ufpe.br/~fns/dsoa/images/SOA.jpg)
 
 Figure 1 - Service-oriented Architecture
 
