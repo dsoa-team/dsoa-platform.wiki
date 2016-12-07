@@ -4,10 +4,8 @@ Em 1997, Laddaga definiu Software Auto-Adaptativo como sendo o software que aval
 
 
 
-
 Enabling technologies:
 * Service and component orientation
-* [Archtectural and design patterns](https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-and-Design-Patterns)
 * Reflection
 * Aspect-oriented programming
 * [Feedback loops] (https://github.com/dsoa-team/dsoa-platform/wiki/Feedback-loops)
