@@ -1,4 +1,4 @@
-[Home] (https://github.com/dsoa-team/dsoa-platform/wiki/)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
 # Padrões Arquiteturais e  de Projeto
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. 
 
