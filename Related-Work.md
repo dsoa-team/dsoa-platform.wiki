@@ -11,6 +11,7 @@
     * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
     * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
     * [SASSY] (https://github.com/dsoa-team/dsoa-platform/wiki/SASSY)
+    * [Descartes](https://github.com/dsoa-team/dsoa-platform/wiki/Descartes)
 
   3. **Models@Runtime:**
  
@@ -19,7 +20,6 @@
     * [Brice Morin] 
     * [Thomas Vogel and Giese] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
     * [Krikava]
-    * [Hueber]
     * [Weyns]
     * [MADAM] (https://github.com/dsoa-team/dsoa-platform/wiki/MADAM)
     * [MUSIC] (https://github.com/dsoa-team/dsoa-platform/wiki/MUSIC)
