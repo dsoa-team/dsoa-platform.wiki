@@ -1,3 +1,4 @@
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts) -> [Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-and-Design-Space)
 # Modeling Dimensions of Self-Adaptive Software Systems
 [Andersson et al. 2009] identificou um conjunto de _dimensões de modelagem_ e as organizou em quatro grupos: 
   * Objetivos do sistema: 
