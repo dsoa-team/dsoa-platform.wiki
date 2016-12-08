@@ -1,4 +1,4 @@
-[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts) -> [Dimensions and Design Space](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-and-Design-Space)
 # A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems
 
 Villegas et. at propõe um _framework_ para a avaliação de sistemas auto-adaptativos. O primeiro passo para a elaboração deste _framework_ correspondeu a uma avaliação e classificação dos trabalhos na área com base em 8 dimensões:
