@@ -5,4 +5,4 @@
   Uma forma intuitiva de imaginar o _espaço de projeto_ é como um espaço Cartesiano no qual as dimensões representam as decisões de projeto, enquanto que os valores possíves destas dimensões representam as opções disponíveis. Tipicamente as dimensões não são independentes, de forma que a tomada de uma decisão em uma dimensão pode restringir as opções possíveis em outra. Na literatura, diferentes trabalhos identificaram e analisaram dimensões relevantes: 
 
   * [Andersson et al. 2009](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions)
-  * [Brun 2013](https://github.com/dsoa-team/dsoa-platform/wiki/Design-Space)
+  * [Brun et al. 2013](https://github.com/dsoa-team/dsoa-platform/wiki/Design-Space)
