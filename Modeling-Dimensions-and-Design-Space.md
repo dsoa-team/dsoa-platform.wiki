@@ -6,3 +6,4 @@
 
   * [Andersson et al. 2009](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions)
   * [Brun et al. 2013](https://github.com/dsoa-team/dsoa-platform/wiki/Design-Space)
+  * [Villegas et al. 2011](https://github.com/dsoa-team/dsoa-platform/wiki/Evaluation-Frameworks)
