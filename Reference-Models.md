@@ -1,6 +1,6 @@
 [Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
 # Modelos de Referência
-  De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
+  De acordo com [Bass 2003], um modelo de referência apresenta uma decomposição padrão de um problema conhecido em partes distintas, as quais cooperativamente resolvem o problema. Além de apresentar as diferentes partes e as respectivas funcionalidades, um modelo de referência representa os fluxos de controle e dados entre elas. 
 
   No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
   * [Laços de Controle] (https://github.com/dsoa-team/dsoa-platform/wiki/Control-Loops)
