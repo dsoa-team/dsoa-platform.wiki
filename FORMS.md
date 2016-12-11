@@ -9,7 +9,7 @@ Em FORMS, um conceito básico é o conceito de subsistema. Um subsistema é uma 
 
 Um sistema auto-adaptativo é composto por dois subsistemas: subsistema base e subsistema reflexivo. O subsistema base é responsável por representar a lógica de negócio do sistema, enquanto o subsistema reflexivo corresponde à representação desse sistema base no plano meta, sendo responsável pela definição das capacidades adaptativas do sistema. Na proposta de FORMS, as ações que compõem as computações reflexivas correspondem às fases definidas no modelo MAPE-K, sendo responsáveis pela monitoração, análise, planejamento, e execução da adaptação do sistema. Essas ações utilizam as informações representadas nos modelos reflectivos, os quais compõem a base de conhecimentos (Knowledge) prevista no modelo da IBM. A figura abaixo apresenta os principais elementos que compõem o modelo FORMS na perspectiva MAPE-K.
 
-![Forms Reference Model - MAPE-K](https://github.com/dsoa-team/dsoa-platform/blob/master/https://github.com/dsoa-team/dsoa-platform/blob/master/Forms-MAPE-K.jpg)
+![Forms Reference Model - MAPE-K](https://github.com/dsoa-team/dsoa-platform/blob/master/Forms-MAPE-K.jpg)
 
 
 
