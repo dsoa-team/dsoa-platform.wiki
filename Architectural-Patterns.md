@@ -3,7 +3,7 @@
 In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. 
 
 ## Padrões Arquiteturais
-* [MAPE-K]
+
 
 ## Padrões de Projeto
 In the sequence we present a small list of design patterns that are used in Dsoa project. 
