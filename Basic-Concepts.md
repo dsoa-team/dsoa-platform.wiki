@@ -20,5 +20,5 @@ Together, these technologies compose the technological foundation that is used i
   3. Engineering Self-Adaptive Systems
     * [Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)
     * [Modelos de Referência ] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
-    * [Padrões Arquiteturais] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Patterns)
+    * [Estilos Arquiteturais] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Patterns)
   
