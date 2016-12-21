@@ -2,7 +2,7 @@
 # Estilos Arquiteturais e Padrões de Projeto
 
 
-## Padrões Arquiteturais
+## Estilos Arquiteturais
 Como descrito em [MKMG 1996], um estilo arquitetural provê um vocabulário de projeto (clients and servers, pipes and filters, blackboards, etc.) e um conjunto de regras determinando como os elementos que compõem o vocabulário podem interagir.
 
 ## Padrões de Projeto
