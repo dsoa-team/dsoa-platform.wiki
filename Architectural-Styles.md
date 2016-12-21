@@ -1,9 +1,9 @@
 [Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts](https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
-# Padrões Arquiteturais e  de Projeto
-In order to implement an adaptive middleware, it is very usefull to kwown various architectural and desing patterns. 
+# Estilos Arquiteturais e Padrões de Projeto
+
 
 ## Padrões Arquiteturais
-
+Como descrito em [MKMG 1996], um estilo arquitetural provê um vocabulário de projeto (clients and servers, pipes and filters, blackboards, etc.) e um conjunto de regras determinando como os elementos que compõem o vocabulário podem interagir.
 
 ## Padrões de Projeto
 In the sequence we present a small list of design patterns that are used in Dsoa project. 
@@ -30,4 +30,6 @@ In the sequence we present a small list of design patterns that are used in Dsoa
   This pattern should be used when we anticipate that an object’s interface needs to be extended in the future. Additional interfaces are defined by extension objects. This means that this patterns enable us to extend the behavior of an object. It can be used when the subject can assume different roles (even unantecipated) roles.</p>
 [The Extension Object Pattern](http://www.cin.ufpe.br/~fns/dsoa/images/patterns/ExtensionObjectsPatternGamma96.jpg)
   
+# References
+[MKMG 1996] Architectural Styles, Design Patterns, and Objects
   Additional information: http://www.mif.vu.lt/~plukas/resources/Extension%20Objects/ExtensionObjectsPattern%20Gamma96.pdf  
