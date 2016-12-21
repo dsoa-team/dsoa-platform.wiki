@@ -7,6 +7,7 @@ In order to introduce the platform, we first motivate it by presenting its conte
 1. [Introduction](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
 2. [Basic Concepts] (https://github.com/dsoa-team/dsoa-platform/wiki/Basic Concepts)
 3. [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work) 
-4. [DSOA Conceptual View](https://github.com/dsoa-team/dsoa-platform/wiki/DSOA-Conceptual-View) 
+4. [DSOA Conceptual View](https://github.com/dsoa-team/dsoa-platform/wiki/DSOA-Conceptual-View)
+5. [References](https://github.com/dsoa-team/dsoa-platform/wiki/References)
 
 In such big universe there are so many languages that it is usually not easy to understand or be understood. To help us to bear this diversity, we centralize the definition of some important terms in our pocket [Glossary](https://github.com/dsoa-team/dsoa-platform/wiki/Glossary). 
