@@ -3,7 +3,7 @@
 
 
 ## Estilos Arquiteturais
-Como descrito em [MKMG 1996], um estilo arquitetural provê um vocabulário de projeto (clients and servers, pipes and filters, blackboards, etc.) e um conjunto de regras determinando como os elementos que compõem o vocabulário podem interagir.
+Como descrito em [MKMG 1996], um estilo arquitetural provê um vocabulário de projeto (clients and servers, pipes and filters, blackboards, etc.) e um conjunto de regras determinando como os elementos que compõem o vocabulário podem interagir, em outras palavras, um estilo arquitetural provê uma linguagem especializada que pode ser utilizada na descrição de uma classe de problemas.
 
 ## Padrões de Projeto
 In the sequence we present a small list of design patterns that are used in Dsoa project. 
