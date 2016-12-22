@@ -1,5 +1,5 @@
 [Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
-  Embora os métodos tradicionais da Engenharia de Software tenham historicamente sido focados essencialmente no desenvolvimento de sistemas funcionalmente corretos, o aumento no tamanho e complexidade das aplicações e a necessidade de adaptação aos ambientes cada vez mais dinâmicos têm impulsionado as pesquisas acerca do desenvolvimento dos sistemas auto-adaptativos [Roadmaps 2 e 1]. Tais sistemas têm como característica fundamental a capacidade de alterar sua estrutura e/ou comportamento em resposta às eventuais variações no ambiente ou no próprio sistema [Roadmap 2].
+  
 Segundo [Mckinley 2004], diferentes tecnologias contribuem de forma fundamental para compor o arcabouço de mecanismos comumente utilizados na confecção dos sistemas adaptativos. 
 
    In his paper, Mckinley considers _separation of concerns_, _computational reflection_, _component-based design_, and _middleware_ as core technologies to support the adaption needs. In our vision, contexts such as pervasive and ubiquious computing and ambience intelligence put even more emphasis on the need for more dynamic and loose coupling between system elements and lead us to include other technologies in that list:
