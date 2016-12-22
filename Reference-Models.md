@@ -4,6 +4,7 @@
 
   No contexto de sistemas auto-adaptativos, vários modelos de referência foram propostos no sentido de servir como ponto de partida para a elaboração da arquitetura destes sistemas. Dentre estes modelos de referência, os seguintes merecem destaque em virtude da influência que eles têm na área:
   * [Laços de Controle] (https://github.com/dsoa-team/dsoa-platform/wiki/Control-Loops)
+  * [The "Figure 8" Model] (https://github.com/dsoa-team/dsoa-platform/wiki/Figure-8-Model)
   * [ACRA] (https://github.com/dsoa-team/dsoa-platform/wiki/ACRA "An Architectural Blueprint for Autonomic Computing")
   * [FORMS] (https://github.com/dsoa-team/dsoa-platform/wiki/FORMS "FORMS: Unifying Reference Model for Formal Specification of Distributed Self-Adaptive Systems")
   * [DYNAMICO] (https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
