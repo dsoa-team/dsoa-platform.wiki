@@ -32,14 +32,15 @@ some deviations or even violations of the desired or expected functionality.<br>
 * **Quality-Based Service Description** are quality documents published or exchanged by requesters and providers specifying quality requests and quality offers, respectively. In our platform, we also refer to these documents as non-functional requirement specifications.
 * **Quality Dimensions** _(aka **quality attributes, quality parameters, or quality characteristics**)_ are used to express "non-functional" capabilities or requirements of SBAs.
 * **QoS Negotiation** means to automatically establish contracts on QoS between service requestors and providers.
-* **Adaptation Types** [Villegas 2013]:
+* **Adaptation Types** [Villegas et al. 2013]:
   * **Preventive Adaptation** occurs when the dynamic monitoring components notify the adaptation components that something relevant has happened, which could eventually lead to some problematic situation. Based on that information the adaptation mechanism can adapt the system in order to prevent the problem.
   * **Corrective Adaptation** occurs when the monitoring mechanism identifies that the goals are no longer satisfied.
   * **Predictive adaptation** takes advantage of both, historical information to anticipate
 risks of goal violation, as well as the identification of plausible symptoms
 that provide evidence to necessitate adaptation eventually.
-* **Modelos de Referência**:  De acordo com [Bass 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
-
+* **Modelos de Referência**:  De acordo com [Bass et al. 2003], um modelo de referência é um padrão para a decomposição de problemas conhecidos em partes distintas, com funcionalidades e fluxos de controle e dados bem definidos. 
+* Sistemas open-adaptive e closed-adaptive [Oreizy et al. 1999]: Um sistema é open-adaptive se novos comportamentos e planos de adaptação podem ser introduzidos durante a sua execução. De outro lado, um sistema é dito closed-adaptive se ele é auto-contido e não está apto a suportar a adição de novos comportamentos, ou seja, eventuais capacidades adaptativas já estão embutidas e não é possível a adição de novos planos de adaptação, nem a modificação direta dos planos existentes.
 # References
-* [Bass 2003] (https://books.google.com.br/books/about/Software_Architecture_in_Practice.html?id=mdiIu8Kk1WMC&redir_esc=y "Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second edn. Addison-Wesley, Reading, Mass (2003)")
-* [Villegas 2013] (https://hal.inria.fr/hal-00713315 "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
+* [Bass et al. 2003] (https://books.google.com.br/books/about/Software_Architecture_in_Practice.html?id=mdiIu8Kk1WMC&redir_esc=y "Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second edn. Addison-Wesley, Reading, Mass (2003)")
+* [Oreizy et al. 1999](http://www.ics.uci.edu/~peymano/papers/ieee-is99.pdf)
+* [Villegas et al. 2013] (https://hal.inria.fr/hal-00713315 "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
