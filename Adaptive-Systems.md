@@ -1,5 +1,7 @@
 [Home] (https://github.com/dsoa-team/dsoa-platform/wiki) -> [Basic Concepts] (https://github.com/dsoa-team/dsoa-platform/wiki/Basic-Concepts)
 
+Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptativos e analisar estes sistemas sob diferentes aspectos com o intuito de oferecer uma base conceitual necessária ao entendimento da presente tese e dos avanços que ela apresenta com relação ao estado da arte na área.
+
 # Sistemas Auto-Adaptativos
   Em 1997, Laddaga definiu Software Auto-Adaptativo como sendo o software que avalia seu próprio comportamento e modifica este comportamento quando a avaliação indica que ele não está realizando o que o software foi originalmente definido para realizar, ou quando uma melhor funcionalidade ou performance é possível. Pouco depois, Oreizy analisou este problema sob uma ótica arquitetural a partir da qual a avaliação e adaptação do sistema eram focadas numa representação arquitetural explícita. Este foco explícito na arquitetura de software é considerado um dos pilares dos sistemas auto-adaptativos, sendo fundamental para a presente tese de doutorado.
 
