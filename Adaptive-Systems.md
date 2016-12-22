@@ -10,5 +10,8 @@
 
 # Adaptação Externa e Laços de Controle
 
+# Suporte Tecnológico
+
+
 # References
 * [Laddaga 1997] Self Adaptive Software: A Position Paper 
