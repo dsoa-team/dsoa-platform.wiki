@@ -24,5 +24,9 @@
   * [Service Component Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Service-Component-Models)
   * [Meta-Modeling](https://github.com/dsoa-team/dsoa-platform/wiki/Meta-Modeling)
 
+# Engenharia dos Sistemas Auto-Adaptativos:
+  * [Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)
+  * [Modelos de Referência ] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
+  * [Estilos Arquiteturais e Padrões de Projeto] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Styles)
 # References
 * [Laddaga 1997] Self Adaptive Software: A Position Paper 
