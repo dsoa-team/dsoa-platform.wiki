@@ -18,7 +18,7 @@ Segundo [Mckinley 2004], diferentes tecnologias contribuem de forma fundamental 
   * _Event processing_: to notify the system about relevant occurrences
   * _Meta-Modeling_ and _Models@runtime_: to promote reuse and enable _adaptation managers_ to operate in a higher abstraction level
 
-Together, these technologies compose the technological foundation that is used in DSOA, our innovative platform that supports the execution of _QoS-aware Service-Based Applications_ (QSBAs). In the sequence, each of those technologies are discussed separately.
+  Together, these technologies compose the technological foundation that is used in DSOA, our innovative platform that supports the execution of _QoS-aware Service-Based Applications_ (QSBAs). In the sequence, each of those technologies are discussed separately.
 
     * [Component Orientation] (http://github.com/dsoa-team/dsoa-platform/wiki/Component-Orientation)
     * [Reflection] (http://github.com/dsoa-team/dsoa-platform/wiki/reflection)
