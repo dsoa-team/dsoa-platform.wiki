@@ -1,6 +1,6 @@
 [Home](https://github.com/dsoa-team/dsoa-platform/wiki/) -> [References](https://github.com/dsoa-team/dsoa-platform/wiki/References)
 
-Este paper apresenta a infraestrutura de monitoração utilizada na plataforma Rainbow, detalhando os mecanismos utilizados para monitorar o sistema em execução, interpretar os resultados da monitoração e verificar propriedades do sistema com base na interpretação realizada. Toda a infraestrutura é centrada em modelos mantidos em tempo de execução.
+Este paper apresenta a infraestrutura de monitoração concebida no projeto DASADA e utilizada na plataforma Rainbow, detalhando os mecanismos utilizados para monitorar um sistema em execução, interpretar os resultados da monitoração e verificar propriedades desse sistema com base na interpretação realizada. Toda a infraestrutura é centrada em modelos mantidos em tempo de execução.
 
 # Monitoração e Adaptação Dinâmicas
   Na análise feita no paper, os autores defendem que um sistema de adaptação dinâmica deve realizar três atividades básicas:
