@@ -19,5 +19,8 @@ padrões arquiteturais e de projeto.
 # Refletindo sobre o Espaço de Projeto
 O conceito de espaço de projeto e as várias dimensões correspondentes foram fundamentais na concepção da plataforma DSOA uma vez que auxiliaram a identificação das várias decisões a serem tomadas e a definir o escopo da solução proposta. No restante dessa seção utilizaremos os grupos de dimensões propostos por [] como referência para apresentar as decisões correspondentes adotadas no projeto.
 
+# O Laço de Controle da Plataforma DSOA
+A plataforma DSOA possui um conjunto de sensores que são responsáveis por fornecer os dados necessários para a construção de modelos representando a própria plataforma, as aplicações em execução e o ambiente externo.
+
 ## Observação:
 Como mencionado anteriormente, a plataforma DSOA deve suportar a execução de aplicações baseadas em serviço e cientes de qualidade. 
