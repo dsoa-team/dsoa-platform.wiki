@@ -1,4 +1,4 @@
-[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Self-Adaptive-Systems)
 # Modelos de Referência
   De acordo com [Bass 2003], um modelo de referência apresenta uma decomposição padrão de um problema conhecido em partes distintas, as quais cooperativamente resolvem o problema. Além de apresentar as diferentes partes e as respectivas funcionalidades, um modelo de referência representa os fluxos de controle e dados entre elas. 
 
