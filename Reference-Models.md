@@ -10,4 +10,4 @@
   * [DYNAMICO](https://github.com/dsoa-team/dsoa-platform/wiki/DYNAMICO "DYNAMICO: A Reference Model for Governing Control Objectives and Context Relevance in Self-Adaptive Software Systems")
 
 # References
-  * [Bass 2003] (https://books.google.com.br/books/about/Software_Architecture_in_Practice.html?id=mdiIu8Kk1WMC&redir_esc=y "Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second edn. Addison-Wesley, Reading, Mass (2003)")
+  * [Bass 2003](https://books.google.com.br/books/about/Software_Architecture_in_Practice.html?id=mdiIu8Kk1WMC&redir_esc=y "Bass, L., Clements, P., Kazman, R.: Software Architecture in Practice. Second edn. Addison-Wesley, Reading, Mass (2003)")
