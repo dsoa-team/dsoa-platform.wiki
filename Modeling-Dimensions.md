@@ -1,4 +1,4 @@
-[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Self-Adaptive](https://github.com/dsoa-team/dsoa-platform/wiki/Self-Adaptive-Systems) -> [Dimensions and Design Space](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-and-Design-Space)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki) -> [Self-Adaptive Systems](https://github.com/dsoa-team/dsoa-platform/wiki/Self-Adaptive-Systems) -> [Dimensions and Design Space](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-and-Design-Space)
 # Modeling Dimensions of Self-Adaptive Software Systems
 [Andersson et al. 2009] identificou um conjunto de _dimensões de modelagem_ e as organizou em quatro grupos: 
   * Objetivos do sistema: 
