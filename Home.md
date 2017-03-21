@@ -5,7 +5,7 @@ This project aims to develop DSOA (Dynamic Service-Oriented Architecture), a mid
 In order to introduce the platform, we first motivate it by presenting its context and the main challenges related to the development of service based applications. Following, we start our journey through the worlds of distributed systems and middleware. Afterwords, we move to the adaptive middleware and autonomic computing planets... Then, we enter the service-orientation galaxy and present its beings and their languages. Finally, we arrive at our final destination, the DSOA land, and present you some its mutant beings... Please, fasten your seatbelts and let's start our trip!!!
 
 1. [Introdução](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
-2. [Sistemas Auto-Adaptativos] (https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
+2. [Sistemas Auto-Adaptativos](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
 3. [Plataformas de Suporte aos Sistemas Auto-Adaptativos](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work) 
 4. [DSOA Conceptual View](https://github.com/dsoa-team/dsoa-platform/wiki/DSOA-Conceptual-View)
 5. [References](https://github.com/dsoa-team/dsoa-platform/wiki/References)
