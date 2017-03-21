@@ -6,7 +6,7 @@ In order to introduce the platform, we first motivate it by presenting its conte
 
 1. [Introdução](https://github.com/dsoa-team/dsoa-platform/wiki/Introduction)
 2. [Sistemas Auto-Adaptativos](https://github.com/dsoa-team/dsoa-platform/wiki/Adaptive-Systems)
-3. [Plataformas de Suporte aos Sistemas Auto-Adaptativos](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work) 
+3. [Plataformas de Suporte aos Sistemas Auto-Adaptativos](https://github.com/dsoa-team/dsoa-platform/wiki/Related-Work) 
 4. [DSOA Conceptual View](https://github.com/dsoa-team/dsoa-platform/wiki/DSOA-Conceptual-View)
 5. [References](https://github.com/dsoa-team/dsoa-platform/wiki/References)
 
