@@ -1,4 +1,4 @@
-[Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki)
 
 Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptativos e analisar estes sistemas sob diferentes aspectos com o intuito de oferecer uma base conceitual necessária ao entendimento da presente tese e dos avanços que ela apresenta com relação ao estado da arte.
 
