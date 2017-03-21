@@ -1,4 +1,4 @@
-[Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki)
 
 # Introduction
 Nowadays, the vast availability of wireless devices and other computer-based systems is leading the research community to invest a lot in the proposition of new engineering processes and technologies capable of supporting the development and operation of self-adaptive systems. In fact, in contexts such as Internet of the Things (IoT) and other inherently pervasive systems, it is impossible to imagining that human administrators are capable of handling every problematic situation involving interactions between application components.
