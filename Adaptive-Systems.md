@@ -28,8 +28,8 @@ Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptati
 
 # Engenharia dos Sistemas Auto-Adaptativos:
   * [Dimensões e Espaço de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Modeling-Dimensions-And-Design-Space)
-  * [Modelos de Referência] (https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
-  * [Estilos Arquiteturais e Padrões de Projeto] (https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Styles)
+  * [Modelos de Referência](https://github.com/dsoa-team/dsoa-platform/wiki/Reference-Models)
+  * [Estilos Arquiteturais e Padrões de Projeto](https://github.com/dsoa-team/dsoa-platform/wiki/Architectural-Styles)
 
 # Sintese
   Em suma...
