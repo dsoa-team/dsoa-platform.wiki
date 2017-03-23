@@ -10,7 +10,7 @@ As aplicações auto-adaptativas são projetadas para suportar, ao longo de sua 
 
   * [Rainbow](https://github.com/dsoa-team/dsoa-platform/wiki/Rainbow)
   * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
-  * [Fractal ECA](https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
+  * [Fractal ECA](https://github.com/dsoa-team/dsoa-platform/wiki/Fractal-ECA)
   * [K@art](https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
   * [Capucine](https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
   * [MADAM](https://github.com/dsoa-team/dsoa-platform/wiki/MADAM)
