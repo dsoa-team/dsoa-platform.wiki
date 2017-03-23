@@ -54,4 +54,5 @@ Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptati
 * [DeRemer 1976] Programming-in-the-large versus Programming-in-the-small
 * [Dijkstra 1972] Notes on structured programming
 * [Magee 1996] Dynamic Structure in Software Architectures
+* [Oreizy 1996] Issues in the runtime modifications of software architectures
 * [Laddaga 1997] Self Adaptive Software: A Position Paper 
