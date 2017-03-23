@@ -10,15 +10,15 @@ As aplicações auto-adaptativas são projetadas para suportar, ao longo de sua 
 
   * [Rainbow](https://github.com/dsoa-team/dsoa-platform/wiki/Rainbow)
   * [Safran](https://github.com/dsoa-team/dsoa-platform/wiki/SAFRAN)
-  * [Fractal ECA] (https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
-  * [K@art] (https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
-  * [Capucine] (https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
-  * [MADAM] (https://github.com/dsoa-team/dsoa-platform/wiki/MADAM)
-  * [MUSIC] (https://github.com/dsoa-team/dsoa-platform/wiki/MUSIC)
-  * [SASSY] (https://github.com/dsoa-team/dsoa-platform/wiki/SASSY)
+  * [Fractal ECA](https://github.com/dsoa-team/dsoa-platform/wiki/Fractal ECA)
+  * [K@art](https://github.com/dsoa-team/dsoa-platform/wiki/k@art)
+  * [Capucine](https://github.com/dsoa-team/dsoa-platform/wiki/Capucine)
+  * [MADAM](https://github.com/dsoa-team/dsoa-platform/wiki/MADAM)
+  * [MUSIC](https://github.com/dsoa-team/dsoa-platform/wiki/MUSIC)
+  * [SASSY](https://github.com/dsoa-team/dsoa-platform/wiki/SASSY)
   * [Descartes](https://github.com/dsoa-team/dsoa-platform/wiki/Descartes)
   * [Brice Morin] 
-  * [Thomas Vogel and Giese] (https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
+  * [Thomas Vogel and Giese](https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
   * [Krikava]
   * [Weyns]
 
