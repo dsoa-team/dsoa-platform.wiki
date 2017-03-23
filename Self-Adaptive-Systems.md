@@ -1,8 +1,9 @@
 [Home](https://github.com/dsoa-team/dsoa-platform/wiki)
 
-Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptativos e analisar estes sistemas sob diferentes aspectos com o intuito de oferecer uma base conceitual necessária ao entendimento da presente tese e dos avanços que ela apresenta com relação ao estado da arte.
+Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptativos e analisar estes sistemas sob diferentes aspectos com o intuito de oferecer uma base conceitual necessária ao entendimento da presente tese e dos avanços que ela apresenta com relação ao estado da arte. O capítulo se inicia com uma breve história da adaptação.
 
-# Configuração
+# Uma breve história da adaptação
+## Configuração
   Em seu paper inovador (datado de 1976), DeRemer[DeRemer 1976] apontou um problema fundamental relacionado ao desevolvimento de sistemas à época. O aumento na complexidade dos sistemas impactando limitando a capacidade dos desenvolvedores de conseguir compreender os sistemas como um todo. Como mencionado pelo autor, as técnicas de programação estruturada [Dijkstra 1972] levavam ao desenvolvimento de sistemas centrado no particionamento dos mesmos em unidades menores e mais coesas. Contudo, a visão do sistema por inteiro e de sua arquitetura era perdida. 
 
   Assim, DeRemer propões a ideia original de se definir linguagens de interconexão de módulos, as quais seriam diferentes (uma vez que trata de uma preocupação diferente) das linguagens de uso geral, utilizadas para o desenvolvimento de módulos individuais. Surgia assim o conceito de _Programming in the Large_. Neste contexto, os elementos (módulos) das aplicações seriam programados individualmente, enquanto que a criação da aplicação corresponderia à montagem de uma configuração.
@@ -11,12 +12,10 @@ Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptati
 
   Uma importante limitação concernente ao uso das ADLs propostas até então era a natureza estática das aplicações construidas a partir dessas linguagens. De fato, uma especificação em ADL quando utilizada na montagem de um sistema dava origem a um sistema estruturado em termos de um conjunto fixo de instâncias de componentes interconectadas [Magee 1996].
 
-# Reconfiguração Dinâmica e Sistemas Adaptativos
+## Reconfiguração Dinâmica e Sistemas Adaptativos
   A necessidade de adaptação dinâmica dos sistemas é conhecida há bastante tempo. Os sistemas com a capacidade de suportar essa necessidade são referenciados aqui como sistemas adaptativos, ou seja, sistemas que suportam a reconfiguração dinâmica.
 
-# Sistemas Auto-Adaptativos
-
-
+## Sistemas Auto-Adaptativos
   Em 1997, Laddaga definiu Software Auto-Adaptativo como sendo o software que avalia seu próprio comportamento e modifica este comportamento quando a avaliação indica que ele não está realizando o que o software foi originalmente definido para realizar, ou quando uma melhor funcionalidade ou performance é possível. Pouco depois, Oreizy analisou este problema sob uma ótica arquitetural a partir da qual a avaliação e adaptação do sistema eram focadas numa representação arquitetural explícita. Este foco explícito na arquitetura de software é considerado um dos pilares dos sistemas auto-adaptativos, sendo fundamental para a presente tese de doutorado.
 
   Embora os métodos tradicionais da Engenharia de Software tenham historicamente sido focados essencialmente no desenvolvimento de sistemas funcionalmente corretos, o aumento no tamanho e complexidade das aplicações e a necessidade de adaptação aos ambientes cada vez mais dinâmicos têm impulsionado as pesquisas acerca do desenvolvimento dos sistemas auto-adaptativos [Roadmaps 2 e 1]. Tais sistemas têm como característica fundamental a capacidade de alterar sua estrutura e/ou comportamento em resposta às eventuais variações no ambiente ou no próprio sistema [Roadmap 2].
