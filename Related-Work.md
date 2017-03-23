@@ -18,7 +18,7 @@ As aplicações auto-adaptativas são projetadas para suportar, ao longo de sua 
   * [SASSY](https://github.com/dsoa-team/dsoa-platform/wiki/SASSY)
   * [Descartes](https://github.com/dsoa-team/dsoa-platform/wiki/Descartes)
   * [Brice Morin] 
-  * [Thomas Vogel and Giese](https://github.com/dsoa-team/dsoa-platform/wiki/Vogel and Giese)
+  * [Thomas Vogel and Giese](https://github.com/dsoa-team/dsoa-platform/wiki/Vogel-and-Giese)
   * [Krikava]
   * [Weyns]
 
