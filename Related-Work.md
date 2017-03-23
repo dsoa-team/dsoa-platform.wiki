@@ -1,4 +1,4 @@
-[Home] (https://github.com/dsoa-team/dsoa-platform/wiki)
+[Home](https://github.com/dsoa-team/dsoa-platform/wiki)
 
 # **Related Work**
 A concepção de aplicações auto-adaptativas baseados em atributos de qualidade é um tema complexo e vem sendo alvo de diversas pesquisas ao longo dos últimos anos. Essa complexidade está relacionada à duas características principais. De um lado está a própria natureza das aplicações auto-adaptativas, as quais devem ser capazes de se adaptar, idealmente sem interferência direta de seus operadores. De outro lado, está a natureza do aspecto de qualidade, que é ortogonal à funcionalidade das aplicações, e deve ser abordado em diferentes níveis, desde a infraestrutura de execução até o nível de sistema em si. 
