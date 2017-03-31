@@ -15,4 +15,4 @@ Dentre os modelos de componentes baseados em serviço, o iPojo vem conseguindo g
 
 
 # References
-* [Service Binder] (http://link.springer.com/chapter/10.1007/978-3-540-24774-6_13#close)
+* [Service Binder](http://link.springer.com/chapter/10.1007/978-3-540-24774-6_13#close)
