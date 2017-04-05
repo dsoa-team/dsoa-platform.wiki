@@ -37,4 +37,4 @@ Villegas et. at propõe um _framework_ para a avaliação de sistemas auto-adapt
 A partir desta classificação, Villegas indentificou que a avaliação das propostas deveria ser realizada em função das propriedades de adaptação. Contudo, muitas destas propriedades não podem ser avaliadas/mensuradas diretamente. Neste contexto, Villegas propõe que estas propriedades sejam avaliadas em função de um conjunto de atributos de qualidade que podem ser mensurados e apresenta o mapeamento destas propriedades de adaptação para atributos de qualidade. Finalmente, são apresentadas métricas de qualidade que podem ser utilizadas na avaliação desses atributos. 
 
 # References
-[Villegas 2011] (https://hal.inria.fr/inria-00578337 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
+[Villegas 2011](https://hal.inria.fr/inria-00578337 "A Framework for Evaluating Quality-Driven Self-Adaptive Software Systems")
