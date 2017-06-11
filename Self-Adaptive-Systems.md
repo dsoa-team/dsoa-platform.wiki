@@ -25,7 +25,9 @@ Este capítulo tem como objetivo apresentar o conceito de sistemas auto-adaptati
 
   Uma vez que as operações citadas acima não fazem parte das linguagens de descrição arquitetural (ADLs), estas linguagens estão inerentemente limitadas à descrição de arquiteturas estáticas. Assim, Oreizy identificou a necessidade de dois outros tipos de linguagens arquiteturais para viabilizar a concepção das arquiteturas dinâmicas:
 
-  * Linguagem para modificação de arquitetura: Descreve o conjunto de operações que devem ser realizadas para modificar a arquitetura.
+  * Linguagem para modificação de arquitetura: Descreve o conjunto de operações que devem ser realizadas para modificar a arquitetura. Em geral, esse tipo de linguagem deve ser operacional.
+
+  * Linguagem de restrição arquitetural: Permite a descrição de restrições que devem ser garantidas, limitando as possibilidades de adaptação. Em geral, esse tipo de linguagem é declarativa.
 
 
 
