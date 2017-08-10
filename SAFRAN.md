@@ -9,8 +9,8 @@ As previously described, the triggering of an adaptation action is based on the 
 Despite its contributions, we identified some important concerns related to SAFRAN. First, they present a limited discussion concerning eventual interference between rules. Second, their reconfiguration scripts are relatively low-level requiring an expert developer in order to implement them. Third, they can only adapt using predefined events, so it is not possible to combine these events in order to consider high-level events defined in accordance with application's needs. In DSOA, we use models@runtime in order to raise the abstraction level and enable simplify the reconfiguration actions.
 
 # References
-1. [An Aspect-Oriented Approach for Developing Self-Adaptive Fractal Components](http://link.springer.com/chapter/10.1007%2F11821946_6)
+1. [An Aspect-Oriented Approach for Developing Self-Adaptive Fractal Components]http://link.springer.com/chapter/10.1007%2F11821946_6)
 2. [WildCAT: a generic framework for context-aware applications] (http://dl.acm.org/citation.cfm?id=1101483)
-3. [FPath and FScript: Language support for navigation and reliable reconfiguration of Fractal architectures] (http://link.springer.com/article/10.1007/s12243-008-0073-y)
+3. [FPath and FScript: Language support for navigation and reliable reconfiguration of Fractal architectures](http://link.springer.com/article/10.1007/s12243-008-0073-y)
 
 [Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related%20Work)
