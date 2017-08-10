@@ -1,4 +1,4 @@
-[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related Work)
+[Related Work](https://github.com/dsoa-team/dsoa-platform/wiki/Related-Work)
 # Capucine
 
 Capucine is a _Dynamic Software Product Line (DSPL)_ for building adaptive context-aware service-oriented applications. It combines _Aspect Oriented System Development (AOSD)_ and _Model Development Engineering (MDE)_ ideas in the proposition of an _Aspect Oriented Modeling (AOM)_ solution that enables the composition of assets from feature diagrams. In Capucine features are mapped to partial models which can be weaved at design or runtime. To enable the conception of those models, Capucine proposes a set of meta-models. 
